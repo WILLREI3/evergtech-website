@@ -1,25 +1,80 @@
-"""Refresh data/cyber-news.json with recent hotel and hospitality cybersecurity headlines.
+"""Refresh data/cyber-news.json with recent U.S. cybersecurity headlines about
+hotels, travel, reservations and events.
 
-Runs daily in GitHub Actions. Uses public news RSS search feeds, keeps only items from
-the last 45 days that mention both a hospitality term and a security term, removes
-duplicates, and stores headline, source, date and link only (never article text).
+Runs daily in GitHub Actions. Uses the U.S. edition of public news RSS search feeds,
+keeps items from the last 45 days whose headline mentions one of the four topics AND a
+security term, leans to U.S. stories (drops foreign-country sources and headlines about
+other countries unless they also mention the U.S.), removes duplicates, and stores
+headline, source, date, link and topic only (never article text).
 """
 import json, re, sys, html, datetime, email.utils, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 
 QUERIES = [
-    'hotel cyberattack', 'hotel data breach', 'hospitality ransomware',
-    'hotel phishing scam', 'hotel chain cybersecurity incident', 'resort data breach guests',
+    # Hotels
+    'hotel cyberattack', 'hotel data breach', 'casino cyberattack', 'resort data breach guests',
+    'hotel phishing scam guests',
+    # Travel
+    'airline cyberattack', 'airport cyberattack', 'travel company data breach', 'cruise line data breach',
+    # Reservations
+    'reservation system cyberattack', 'booking scam travelers', 'online travel agency data breach',
+    'vacation rental scam',
+    # Events
+    'ticketing data breach', 'event ticket scam', 'venue cyberattack', 'conference attendees data breach',
 ]
-HOSP = re.compile(r'\b(hotels?|hospitality|resorts?|casino|inns?|motels?|booking\.com|airbnb|marriott|hilton|hyatt|ihg|wyndham|choice hotels|best western|accor|mgm|caesars|guest)\b', re.I)
-SEC = re.compile(r'\b(cyber\w*|data breach\w*|vendor breach\w*|breach(?:es|ed)? (?:of|affecting|exposes?) (?:guest|customer|personal|data)\w*|hack\w*|ransomware|phishing|malware|scam\w*|data leak|leaked|stolen data|fraud)\b', re.I)
-MAX_AGE_DAYS, MAX_ITEMS = 45, 12
+
+TOPICS = [  # first match wins; order = display priority
+    ('Hotels', r'hotels?|resorts?|motels?|inns?|casinos?|hospitality|marriott|hilton|hyatt|ihg|wyndham|choice hotels|best western|mgm|caesars|golden nugget|sahara|guests?'),
+    ('Events', r'events?|tickets?|ticketing|ticketmaster|live nation|eventbrite|stubhub|concerts?|stadiums?|venues?|arenas?|conventions?|conferences?|festivals?|super bowl'),
+    ('Reservations', r'reservations?|bookings?|booking\.com|expedia|priceline|kayak|airbnb|vrbo|opentable|tripadvisor|travel agenc\w+|sabre|amadeus|vacation rentals?'),
+    ('Travel', r'travel\w*|airlines?|airports?|flights?|cruises?|cruise lines?|tsa|rental cars?|car rentals?|passengers?|delta|united airlines|american airlines|southwest|jetblue|alaska airlines|spirit airlines|frontier airlines|amtrak'),
+]
+TOPICS = [(name, re.compile(r'\b(' + pat + r')\b', re.I)) for name, pat in TOPICS]
+
+SEC = re.compile(r'\b(cyber\w*|data breach\w*|vendor breach\w*|hack\w*|ransomware|phishing|malware|scam\w*|data leak\w*|leaked|stolen data|fraud\w*|outage caused by|it outage|systems? attack)\b', re.I)
+BREACH_CTX = re.compile(r'\bbreach', re.I)
+DATA_CTX = re.compile(r'\b(data|guests?|customers?|records?|leak\w*|security|personal|information|vendor|system|accounts?)\b', re.I)
+
+# Lean to U.S. stories
+FOREIGN_TLD = set('uk jp kr in au ca de fr es it nl ie nz sg my ph za cn hk tw br mx ae pk ng ke ru pl se no dk fi ch at be pt gr tr il id th vn ar cl co.uk'.split())
+FOREIGN_WORDS = re.compile(r"\b(UK|U\.K\.|Britain|British|Brits?|England|English|Scotland|Scottish|Wales|Welsh|Ireland|Irish|London|Europe|European|EU|Japan|Japanese|Tokyo|Osaka|Korea|Korean|Seoul|China|Chinese|India|Indian|Australia|Australian|Canada|Canadian|Singapore|Dubai|Thailand|Philippines|Malaysia|Indonesia|Germany|German|France|French|Spain|Spanish|Italy|Italian|Mexico|Mexican|Premier Inn|Travelodge)\b")
+US_WORDS = re.compile(r"\b(U\.S\.|US|USA|America|American|Americans|nationwide|FBI|FTC|TSA|Las Vegas|New York|NYC|Chicago|Los Angeles|Miami|Orlando|Atlanta|Boston|Dallas|Houston|Seattle|Denver|Phoenix|Philadelphia|Washington|Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|West Virginia|Wisconsin|Wyoming)\b")
+
+MAX_AGE_DAYS, MAX_ITEMS = 45, 20
+
+
+def topic_of(title):
+    for name, rx in TOPICS:
+        if rx.search(title):
+            return name
+    return None
+
+
+def is_us(title, source_url):
+    if re.search(r'[^\x00-ɏ‐-›€]', title):  # non-Latin script
+        return False
+    host = urllib.parse.urlparse(source_url or '').hostname or ''
+    parts = host.split('.')
+    if len(parts) >= 2 and (parts[-1] in FOREIGN_TLD or '.'.join(parts[-2:]) in FOREIGN_TLD):
+        return False
+    if FOREIGN_WORDS.search(title) and not US_WORDS.search(title):
+        return False
+    return True
+
+
+def keep(title, source_url):
+    t = topic_of(title)
+    if not t or not (SEC.search(title) or (BREACH_CTX.search(title) and DATA_CTX.search(title))) or not is_us(title, source_url):
+        return None
+    return t
+
 
 def fetch(q):
     url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': q + ' when:30d', 'hl': 'en-US', 'gl': 'US', 'ceid': 'US:en'})
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (evergtech.com news refresher)'})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read()
+
 
 def items():
     now = datetime.datetime.now(datetime.timezone.utc)
@@ -34,6 +89,7 @@ def items():
             link = (it.findtext('link') or '').strip()
             src_el = it.find('source')
             source = (src_el.text or '').strip() if src_el is not None else ''
+            source_url = src_el.get('url', '') if src_el is not None else ''
             if source and title.endswith(' - ' + source):
                 title = title[: -len(' - ' + source)]
             try:
@@ -42,21 +98,31 @@ def items():
                 continue
             if (now - when).days > MAX_AGE_DAYS or not link.startswith('https://'):
                 continue
-            if not (HOSP.search(title) and (SEC.search(title) or re.search(r'\bbreach', title, re.I) and re.search(r'\b(data|guest|record|leak|security|it)\b', title, re.I))):
+            topic = keep(title, source_url)
+            if not topic:
                 continue
             key = re.sub(r'[^a-z0-9]', '', title.lower())[:60]
             if key in seen:
                 continue
             seen.add(key)
-            out.append({'title': title, 'source': source, 'date': when.date().isoformat(), 'url': link})
+            out.append({'title': title, 'source': source, 'date': when.date().isoformat(), 'url': link, 'topic': topic})
     out.sort(key=lambda x: x['date'], reverse=True)
-    return out[:MAX_ITEMS]
+    # keep a mix: at most 8 from any one topic
+    mixed, count = [], {}
+    for x in out:
+        if count.get(x['topic'], 0) < 8:
+            mixed.append(x); count[x['topic']] = count.get(x['topic'], 0) + 1
+    return mixed[:MAX_ITEMS]
+
 
 if __name__ == '__main__':
     found = items()
     path = 'data/cyber-news.json'
     if not found:
         print('No items found; keeping the previous file.'); sys.exit(0)
-    data = {'updated': datetime.date.today().isoformat(), 'items': found}
+    data = {'updated': datetime.date.today().isoformat(), 'region': 'US', 'items': found}
     json.dump(data, open(path, 'w'), indent=1, ensure_ascii=False)
-    print('Wrote', len(found), 'items')
+    counts = {}
+    for x in found:
+        counts[x['topic']] = counts.get(x['topic'], 0) + 1
+    print('Wrote', len(found), 'items', counts)
