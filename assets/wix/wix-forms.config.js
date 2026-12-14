@@ -8,6 +8,7 @@ export const WIX_FORMS = {
       purpose_kxht7w: true,
       name_103wp7: true,
       work_email_3o21cc: true,
+      phone_5a7b35: true,
       property_j1undw: true,
       role_ujxwt2: true,
       property_type_03biwf: true,

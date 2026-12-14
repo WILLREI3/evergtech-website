@@ -158,11 +158,11 @@
         <div class="vendor-note" id="vendor" hidden><b>Thanks, but this form is for hotels and venues.</b> We don't take vendor or marketing pitches here. If we're looking for a partner, we'll reach out on LinkedIn.</div>
         <div id="rest">
           <div class="two"><label for="name">Name<input id="name" autocomplete="name" required></label><label for="email">Work email<input id="email" type="email" autocomplete="email" required></label></div>
-          <div class="two"><label for="prop">Property or company<input id="prop" required></label>
-            <label for="role">Your role<select id="role" required><option value="">Choose one</option><option>Owner or asset manager</option><option>General manager</option><option>Operations or IT lead</option><option>Event planner</option><option>Other</option></select></label></div>
-          <div class="two"><label for="type">Property type<select id="type"><option>Boutique hotel</option><option>Hotel group</option><option>Event venue</option><option>Other</option></select></label>
-            <label for="keys">Number of rooms<select id="keys"><option>Under 50</option><option>50 to 150</option><option>150 to 300</option><option>300+</option></select></label></div>
-          <label for="when">When are you looking to act?<select id="when" required><option value="">Choose one</option><option>Right away</option><option>Within 3 months</option><option>3 to 6 months</option><option>Just researching</option></select></label>
+          <div class="two"><label for="phone">Phone<input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(201) 555-0142" required></label><label for="prop">Property or company<input id="prop" required></label></div>
+          <div class="two"><label for="role">Your role<select id="role" required><option value="">Choose one</option><option>Owner or asset manager</option><option>General manager</option><option>Operations or IT lead</option><option>Event planner</option><option>Other</option></select></label>
+            <label for="type">Property type<select id="type"><option>Boutique hotel</option><option>Hotel group</option><option>Event venue</option><option>Other</option></select></label></div>
+          <div class="two"><label for="keys">Number of rooms<select id="keys"><option>Under 50</option><option>50 to 150</option><option>150 to 300</option><option>300+</option></select></label>
+            <label for="when">When are you looking to act?<select id="when" required><option value="">Choose one</option><option>Right away</option><option>Within 3 months</option><option>3 to 6 months</option><option>Just researching</option></select></label></div>
           <label for="msg">What's your biggest technology headache?<textarea id="msg" rows="3"></textarea></label>
           <div class="hp" aria-hidden="true"><label for="website">Leave this field empty<input id="website" tabindex="-1" autocomplete="off"></label></div>
           <label class="human" for="human"><input type="checkbox" id="human"> <span>I'm a person, not an automated program</span></label>
@@ -219,6 +219,8 @@
     var purpose=$('purpose').value, n=$('name').value.trim(), m=$('email').value.trim(), p=$('prop').value.trim();
     if(!purpose) return fail('Choose what brings you here.');
     if(!n||!p||!$('role').value||!$('when').value) return fail('Fill in your name, property, role and timing to continue.');
+    var ph=$('phone').value.replace(/[^\d+]/g,''), dg=ph.replace(/\D/g,'');
+    if(dg.length===10) ph='+1'+dg; else if(dg.length===11&&dg[0]==='1') ph='+'+dg; else if(ph[0]==='+'&&dg.length>=8&&dg.length<=15) ph='+'+dg; else return fail('Enter a phone number we can reach you on, like (201) 555-0142.');
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)) return fail('Enter a valid work email, like name@yourhotel.com.');
     if(!$('human').checked) return fail('Tick the box to confirm you\'re a person.');
     // bot traps: hidden field filled, submitted too fast, or no human activity on the page
@@ -228,7 +230,7 @@
     var PURPOSE={assess:'Technology assessment for my property',support:'IT or security help now',event:'Planning an event at a venue'};
     import('./assets/wix/ets-form.js').then(function(mod){
       var T=mod.T, v={};
-      var map={purpose_kxht7w:PURPOSE[purpose],name_103wp7:n,work_email_3o21cc:m,property_j1undw:p,role_ujxwt2:$('role').value,property_type_03biwf:$('type').value,rooms_6pg2t7:$('keys').value,timing_4r7849:$('when').value,headache_qhtmi3:$('msg').value};
+      var map={purpose_kxht7w:PURPOSE[purpose],name_103wp7:n,work_email_3o21cc:m,phone_5a7b35:ph,property_j1undw:p,role_ujxwt2:$('role').value,property_type_03biwf:$('type').value,rooms_6pg2t7:$('keys').value,timing_4r7849:$('when').value,headache_qhtmi3:$('msg').value};
       Object.keys(map).forEach(function(k){ if(T[k]) v[k]=map[k]; });
       return mod.submitAssessment(v);
     }).then(function(){
