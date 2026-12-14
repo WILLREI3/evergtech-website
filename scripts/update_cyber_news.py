@@ -12,7 +12,7 @@ QUERIES = [
     'hotel phishing scam', 'hotel chain cybersecurity incident', 'resort data breach guests',
 ]
 HOSP = re.compile(r'\b(hotels?|hospitality|resorts?|casino|inns?|motels?|booking\.com|airbnb|marriott|hilton|hyatt|ihg|wyndham|choice hotels|best western|accor|mgm|caesars|guest)\b', re.I)
-SEC = re.compile(r'\b(cyber\w*|breach\w*|hack\w*|ransomware|phishing|malware|scam\w*|data leak|leaked|stolen data|attack\w*|fraud)\b', re.I)
+SEC = re.compile(r'\b(cyber\w*|data breach\w*|vendor breach\w*|breach(?:es|ed)? (?:of|affecting|exposes?) (?:guest|customer|personal|data)\w*|hack\w*|ransomware|phishing|malware|scam\w*|data leak|leaked|stolen data|fraud)\b', re.I)
 MAX_AGE_DAYS, MAX_ITEMS = 45, 12
 
 def fetch(q):
@@ -42,7 +42,7 @@ def items():
                 continue
             if (now - when).days > MAX_AGE_DAYS or not link.startswith('https://'):
                 continue
-            if not (HOSP.search(title) and SEC.search(title)):
+            if not (HOSP.search(title) and (SEC.search(title) or re.search(r'\bbreach', title, re.I) and re.search(r'\b(data|guest|record|leak|security|it)\b', title, re.I))):
                 continue
             key = re.sub(r'[^a-z0-9]', '', title.lower())[:60]
             if key in seen:
