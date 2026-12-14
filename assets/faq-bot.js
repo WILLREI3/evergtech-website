@@ -38,6 +38,8 @@
       a: 'Please call us now at ' + CALL + ' or email ' + MAIL + '. If you think card or guest data is at risk, call first.' },
     { id: 'security', q: 'How do you protect a hotel from cyberattacks?', k: 'cyber cybersecurity security phishing hack hacking ransomware protect threat threats',
       a: 'We lock down payment systems, guest data and staff inboxes, train staff to spot phishing, and watch for threats 24/7. Read <a href="' + home('hotel-cybersecurity-front-desk') + '">why the front desk is your biggest risk</a>.' },
+    { id: 'news', q: 'What cyber threats are hitting hotels right now?', k: 'news recent latest current breach breaches attack attacks hitting happening incidents watch threats',
+      a: 'See our <a href="' + home('cyber-watch') + '">Hotel Cyber Watch</a>: recent breaches, ransomware and scams affecting hotels, refreshed every morning.' },
     { id: 'ai', q: 'How can AI help my hotel?', k: 'ai artificial intelligence automation automate chatbot concierge forecast forecasting',
       a: 'The uses that pay off: a multilingual digital concierge for routine guest questions, automatic request routing between departments, and staffing and demand forecasts from your occupancy data. Read <a href="' + home('ai-for-boutique-hotels') + '">where AI actually pays off</a>.' },
     { id: 'wifi', q: 'Can you help with Wi-Fi or event Wi-Fi?', k: 'wifi wi-fi wireless internet network slow event events conference ballroom bandwidth',
