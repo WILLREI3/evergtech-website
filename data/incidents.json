@@ -1,0 +1,163 @@
+{
+ "note": "ETS tally of hospitality data breaches (hotels, travel, reservations, events) reported or claimed in the U.S. or at vendors serving U.S. hospitality. One entry per incident; a vendor breach counts once. 'auto' entries were added by the daily news bot.",
+ "updated": "2026-12-16",
+ "incidents": [
+  {
+   "year": 2026,
+   "date": "2026-02-15",
+   "org": "Pyramid Global Hospitality",
+   "topic": "Hotels",
+   "status": "confirmed",
+   "detail": "Guest and employee data; affected count revised to 139,000+",
+   "url": "https://privacyterms.io/hotel-travel-data-breach-statistics-2026",
+   "source": "privacyterms.io",
+   "aliases": [
+    "Pyramid"
+   ]
+  },
+  {
+   "year": 2026,
+   "date": "2026-04-15",
+   "org": "Booking.com",
+   "topic": "Reservations",
+   "status": "reported",
+   "detail": "Guest booking data leak",
+   "url": "https://blog.noovy.com/hotel-cybersecurity",
+   "source": "Noovy"
+  },
+  {
+   "year": 2026,
+   "date": "2026-05-15",
+   "org": "Waterford Hotel Group",
+   "topic": "Hotels",
+   "status": "confirmed",
+   "detail": "Security incident; residents notified in September",
+   "url": "https://databreach.watch/breaches/hospitality",
+   "source": "databreach.watch",
+   "aliases": [
+    "Waterford"
+   ]
+  },
+  {
+   "year": 2026,
+   "date": "2026-09-22",
+   "org": "Moscone Center",
+   "topic": "Events",
+   "status": "claimed",
+   "detail": "Listed by a ransomware group",
+   "url": "https://databreach.watch/breaches/hospitality",
+   "source": "databreach.watch",
+   "aliases": [
+    "Moscone"
+   ]
+  },
+  {
+   "year": 2026,
+   "date": "2026-10-19",
+   "org": "Hotel DuPont",
+   "topic": "Hotels",
+   "status": "claimed",
+   "detail": "Listed by a ransomware tracker; unconfirmed",
+   "url": "https://databreach.watch/breaches/hospitality",
+   "source": "databreach.watch",
+   "aliases": [
+    "DuPont"
+   ]
+  },
+  {
+   "year": 2026,
+   "date": "2026-11-20",
+   "org": "StubHub International",
+   "topic": "Events",
+   "status": "reported",
+   "detail": "StubHub International Confirms Authorities Notified Following Customer Data Breach",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwR2xsYmtxdFZXUlg2X1FjbkE0MVRMV0FfcllhVFVYZ2NpSlBXN0lmaWdjX1otRV9QdG1VdGVhZ01MeW9MQ0xQZS04dGY0elp4MGs2RWFEZE9udURiaTVrS1pWbFRRTGEzaGZxbWNvZXlHdFNCTUUwSEdzYUdkN1k?oc=5",
+   "source": "TicketNews",
+   "auto": true
+  },
+  {
+   "year": 2026,
+   "date": "2026-11-23",
+   "org": "Cendyn (hotel CRM vendor)",
+   "topic": "Hotels",
+   "status": "confirmed",
+   "detail": "Guest and reservation data at Rosewood, Virgin Hotels Las Vegas, SAHARA, Golden Nugget, Sonesta, Monarch, Muckleshoot and others",
+   "url": "https://www.claimdepot.com/data-breach/cendyn-2026-12",
+   "source": "Claim Depot",
+   "aliases": [
+    "Cendyn",
+    "Rosewood",
+    "Virgin Hotels",
+    "SAHARA",
+    "Sahara Las Vegas",
+    "Golden Nugget",
+    "Sonesta",
+    "Monarch",
+    "Muckleshoot",
+    "Viceroy",
+    "Arlo"
+   ]
+  },
+  {
+   "year": 2026,
+   "date": "2026-11-27",
+   "org": "Live Nation",
+   "topic": "Events",
+   "status": "reported",
+   "detail": "Live Nation Data Breach Affected 1,394 People, State Filings Raise Notification Questions",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzBGdEZJN19hVFVIeEZMVTV5SUZBS0l5dEZraG4xaWxCWWVfbTE0a1puSk1PM0xfZjNGRHdwNURzRjA4dWt6TlFkVjdaeVBYNXlMQkc3SkY2MDd3OURkam1yUGJYZnRnU3pfci15Zk5xU3llYklkUlBuSU9QVzJJdm1tLVJDY1NT?oc=5",
+   "source": "TicketNews",
+   "auto": true
+  },
+  {
+   "year": 2026,
+   "date": "2026-12-03",
+   "org": "Vail Resorts",
+   "topic": "Travel",
+   "status": "claimed",
+   "detail": "Ransomware group claim; lawsuits filed",
+   "url": "https://www.breachsense.com/breaches/vail-resorts-data-breach/",
+   "source": "Breachsense",
+   "aliases": [
+    "Vail"
+   ]
+  },
+  {
+   "year": 2026,
+   "date": "2026-12-07",
+   "org": "Delta Air Lines",
+   "topic": "Travel",
+   "status": "reported",
+   "detail": "Lawsuits over ~139,000 passport numbers",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ192enlDY3NMYnpOWEFqakFLbmFrbld1d3ltNVc0WWZNSW5fcFFOTnpYQmx2cDBXbXRpWVNISEJGYzJrNTFaLWw0YUZibHVxUHpkMnBzeEg4ZEp3RWFWR0Nfa3ZlQ1ZYWnY4M1JrRFNsTi1oM3NLaTdMX3lSbnNBanNHckRmWUxyXzRUcXF5SHBPZWNSbVUyWHBQSGZteThQWW1TVmxGa0gyaUhMQTJzMWo4TVgwZTc5NVBqSTd6eFRiRDJYeXlZRWtfX3MyN2NHWjlNSUl0TXJYQdIB7gFBVV95cUxNVmFVM0pEdzh4ODd2T3JBQ2ZsRmhRZzJ5OGFQbHFhdzdFZUFyWVE4a3NybzRsR1ZRT2c3NEliWVpJWGo3YndySnFadWNFV3JwVmpacTE0blVwZXlLSzR6UmtFZENHbGc2cmc4Y1JPYm1ZY3d0U2oxSEstUUR3NFRtOVV3UHJBODFGdE5hYzE3UWxjUEwwakk1NW5SbllmT25QVVBsdHQ2Y1FfYXhCUF9rWWZ3MzhtRXEzeHBaeG1LVGt0Nk43bVM1a0NwUHBTVDFxV3pqYmZuelJyLWY1d0VMdks1dE9tWG9kaVlfLUVn?oc=5",
+   "source": "95.5 WSB",
+   "aliases": [
+    "Delta"
+   ]
+  },
+  {
+   "year": 2026,
+   "date": "2026-12-11",
+   "org": "Lighthouse (hotel software vendor)",
+   "topic": "Reservations",
+   "status": "reported",
+   "detail": "Reservations exposed at up to 1,200 hotels",
+   "url": "https://www.hotelnewsresource.com/article144113.html",
+   "source": "Hotel News Resource",
+   "aliases": [
+    "Lighthouse"
+   ]
+  },
+  {
+   "year": 2026,
+   "date": "2026-12-15",
+   "org": "Saratoga Casino",
+   "topic": "Hotels",
+   "status": "reported",
+   "detail": "Saratoga Casino data breach exposed social security numbers",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVptbkFaeHRwN1BMRTVsNTlvNEs5YmZCaDF6S0tIc1ZqeE81a004MXlNZ2d1RXZ6NGZPcnc5Y1NqY2d5cUtXd21MQWxLMGFsd19uTzdEeWV1ejcxNVhna3gyWWxBRW95bUNnME5SOHF0cTk4VlZsM212OHFtREd0RVVUbjZMWmR3V0cyM003dUN3M0M4bGJSb3lLN241cUJXRDhWSTB1dkU5VmxqRDd0cndWTE9udXhxMklHZU1wWnM2Q0Q4?oc=5",
+   "source": "The Daily Gazette",
+   "auto": true
+  }
+ ]
+}

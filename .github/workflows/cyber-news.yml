@@ -21,5 +21,5 @@ jobs:
         run: |
           git config user.name "ETS news bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/cyber-news.json
+          git add data/cyber-news.json data/incidents.json
           git diff --cached --quiet || (git commit -m "Refresh hotel cyber news" && git push)

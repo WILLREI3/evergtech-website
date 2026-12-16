@@ -134,6 +134,80 @@ def items():
     return mixed[:MAX_ITEMS]
 
 
+# ---------- Year-to-date breach tally ----------
+INCIDENT = re.compile(r"\b(data breach\w*|breach\w*|ransomware|cyber ?-?attack\w*|hack(?:ed|ers? (?:hit|breach\w*|access\w*|stole))|data leak\w*|data exposure|security incident|cyber incident|exposed (?:guest|customer|passenger|personal) data)\b", re.I)
+NOT_INCIDENT = re.compile(r"\b(scam|phishing|warns? (?:of|about)|tips|how to|what to do|guide|lessons|could|would|might|outage|no (?:guest |customer |passenger |personal )?(?:data|information)|not (?:affected|impacted|compromised)|no evidence|denies|false claim)\b", re.I)
+VERB = r"(?i:data breach|breach|cyber ?-?attack|ransomware|hack|security incident|cyber incident|data leak|data exposure|confirms|confirmed|discloses|disclosed|reports|reported|reveals|hit by|hit with|hit|suffers|sued|investigating|notifies|notified|exposes|exposed|hacked|says|warns)"
+NAME = r"(?P<org>[A-Z0-9][\w&'’.\-]*(?: (?:[A-Z0-9][\w&'’.\-]*|&|of|de|and))*?)"
+PREFIX = r"(?:(?i:(?:the )?(?:hotel|resort|casino|airline|travel|ticketing|booking|hospitality|cruise|event)s? (?:giant|chain|operator|company|firm|group|provider|platform|vendor|brand|owner) ))?"
+ORG_PATTERNS = [
+    re.compile(r"^" + PREFIX + NAME + r"(?:'s|’s)? " + VERB + r"\b"),
+    re.compile(r"(?i:breach|cyber ?-?attack|hack|ransomware attack|cyber incident|security incident|data leak) (?i:at|on|of|hits|hit|against|affecting) " + NAME.replace('*?)', '*)') + r"(?=$|[ ,:;.!?])"),
+]
+GENERIC = set("""the a an hotel hotels resort resorts casino casinos group global hospitality inc llc corp corporation co company holdings air lines airline airlines cruise cruises line travel international worldwide brands brand management partners""".split())
+NOT_ORG = re.compile(r"^(?:cyber\w*|hackers?|data|hotels?|airlines?|travel\w*|booking|bookings|scam\w*|police|fbi|ftc|tsa|report\w*|new|how|why|what|when|major|guests?|customers?|passengers?|travelers?|thousands|millions|breach\w*|ransomware|warning|alert|watch|lawsuit|class|second|another|two|three|top|this|these|experts?|study|survey|exclusive|update|breaking|video|watch|resorts?|casinos?|cruise\w*|airports?|events?|tickets?|state|states|federal|us|u\.s\.|america\w*)\b", re.I)
+
+
+def org_key(name):
+    words = [w for w in re.split(r"[^a-z0-9]+", name.lower()) if w and w not in GENERIC]
+    return ' '.join(words)
+
+
+def extract_org(title):
+    title = re.sub(r'^[\w ]{2,20} \| ', '', title)
+    if not INCIDENT.search(title) or NOT_INCIDENT.search(title):
+        return None
+    for rx in ORG_PATTERNS:
+        m = rx.search(title)
+        if not m:
+            continue
+        org = m.group('org').strip(" -–—:'’")
+        if len(org) < 3 or len(org) > 45 or NOT_ORG.match(org):
+            continue
+        if US_WORDS.fullmatch(org) or not org_key(org):
+            continue
+        return org
+    return None
+
+
+def same_incident(key, inc):
+    keys = [org_key(inc['org'])] + [org_key(a) for a in inc.get('aliases', [])]
+    for k in keys:
+        if not k:
+            continue
+        if key == k or key.split()[0] == k.split()[0]:
+            return True
+    return False
+
+
+def update_tally(items, path='data/incidents.json'):
+    try:
+        data = json.load(open(path))
+    except Exception:
+        data = {'incidents': []}
+    try:
+        excluded = {l.strip().lower() for l in open('data/incidents-exclude.txt') if l.strip() and not l.startswith('#')}
+    except Exception:
+        excluded = set()
+    added = []
+    for it in sorted(items, key=lambda x: x['date']):
+        org = extract_org(it['title'])
+        if not org or org.lower() in excluded:
+            continue
+        key = org_key(org)
+        year = int(it['date'][:4])
+        if any(i['year'] == year and same_incident(key, i) for i in data['incidents']):
+            continue
+        inc = {'year': year, 'date': it['date'], 'org': org, 'topic': it['topic'], 'status': 'reported',
+               'detail': it['title'], 'url': it['url'], 'source': it['source'], 'auto': True}
+        data['incidents'].append(inc)
+        added.append(org)
+    data['incidents'].sort(key=lambda x: x['date'])
+    data['updated'] = datetime.date.today().isoformat()
+    json.dump(data, open(path, 'w'), indent=1, ensure_ascii=False)
+    print('Tally:', sum(1 for i in data['incidents'] if i['year'] == datetime.date.today().year), 'this year; added', added)
+
+
 if __name__ == '__main__':
     found = items()
     path = 'data/cyber-news.json'
@@ -141,6 +215,7 @@ if __name__ == '__main__':
         print('No items found; keeping the previous file.'); sys.exit(0)
     data = {'updated': datetime.date.today().isoformat(), 'region': 'US', 'items': found}
     json.dump(data, open(path, 'w'), indent=1, ensure_ascii=False)
+    update_tally(found)
     counts = {}
     for x in found:
         counts[x['topic']] = counts.get(x['topic'], 0) + 1
