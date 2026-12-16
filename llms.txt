@@ -1,0 +1,19 @@
+# Evergreen Tech Services (ETS)
+
+> Evergreen Tech Services is a U.S. hospitality technology consulting and managed services firm. ETS runs managed IT, cybersecurity and practical AI for boutique hotels, hotel groups and event venues, with 24/7 monitoring and support. Based in Jersey City, New Jersey, serving properties across the United States. Phone (201) 228-0411. Free technology assessments are offered at https://www.evergtech.com/#assessment.
+
+## Services
+- [Managed IT and support plans](https://www.evergtech.com/#plans): network, guest Wi-Fi, PMS and POS integration, help desk and 24/7 monitoring for hotels and venues.
+- [Free technology assessment](https://www.evergtech.com/#assessment): a no-cost review of a property's network, security, systems and AI readiness, followed by a call and a written report.
+
+## Guides
+- [Hotel cybersecurity: why the front desk is your biggest risk](https://www.evergtech.com/hotel-cybersecurity-front-desk): the most common attacks on hotel front desks and how to stop them.
+- [AI for boutique hotels: where it actually pays off](https://www.evergtech.com/ai-for-boutique-hotels): practical AI uses for independent hotels, and which to skip.
+- [Event Wi-Fi checklist: 10 questions to ask your venue](https://www.evergtech.com/event-wifi-checklist): what event planners should confirm about venue Wi-Fi.
+- [December 2026 hotel breaches: what they mean for your property](https://www.evergtech.com/hotel-cyber-briefing-december-2026): monthly briefing on recent hotel cyber incidents and five steps to take.
+
+## Live resources
+- [Hotel Cyber Watch](https://www.evergtech.com/cyber-watch): daily U.S. headlines on cyberattacks, data breaches and scams affecting hotels, travel, reservations and events, plus a sourced year-to-date tally of hospitality breaches.
+
+## Optional
+- [Privacy policy](https://www.evergtech.com/privacy-policy)
