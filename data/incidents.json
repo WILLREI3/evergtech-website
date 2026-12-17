@@ -1,6 +1,6 @@
 {
  "note": "ETS tally of hospitality data breaches (hotels, travel, reservations, events) reported or claimed in the U.S. or at vendors serving U.S. hospitality. One entry per incident; a vendor breach counts once. 'auto' entries were added by the daily news bot.",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "incidents": [
   {
    "year": 2026,
@@ -157,6 +157,17 @@
    "detail": "Saratoga Casino data breach exposed social security numbers",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVptbkFaeHRwN1BMRTVsNTlvNEs5YmZCaDF6S0tIc1ZqeE81a004MXlNZ2d1RXZ6NGZPcnc5Y1NqY2d5cUtXd21MQWxLMGFsd19uTzdEeWV1ejcxNVhna3gyWWxBRW95bUNnME5SOHF0cTk4VlZsM212OHFtREd0RVVUbjZMWmR3V0cyM003dUN3M0M4bGJSb3lLN241cUJXRDhWSTB1dkU5VmxqRDd0cndWTE9udXhxMklHZU1wWnM2Q0Q4?oc=5",
    "source": "The Daily Gazette",
+   "auto": true
+  },
+  {
+   "year": 2026,
+   "date": "2026-12-17",
+   "org": "Hostelworld",
+   "topic": "Hotels",
+   "status": "reported",
+   "detail": "Hostelworld says hackers accessed guest bookings as scams hit travelers",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZjFVa0lNWG5KQnc3blRNUElVbFZ3ZlZFa011dWVtTlVxbTROSlY5RFlBa3ZLOGlxRGdaQ0RLbmprQlRBakxTZUtFaUVFT1REMlM2eGVOczJ4MTRpZUJZMXV6TVhzT2V4TnBzYkZ4TW9nZlB6ekVCV0VnMDdsVEhWb1FiZHY1ODNpMm1BcWZ5am9ySGRFRDBn?oc=5",
+   "source": "MLQ.ai",
    "auto": true
   }
  ]

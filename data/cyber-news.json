@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "region": "US",
  "items": [
+  {
+   "title": "Hostelworld says hackers accessed guest bookings as scams hit travelers",
+   "source": "MLQ.ai",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZjFVa0lNWG5KQnc3blRNUElVbFZ3ZlZFa011dWVtTlVxbTROSlY5RFlBa3ZLOGlxRGdaQ0RLbmprQlRBakxTZUtFaUVFT1REMlM2eGVOczJ4MTRpZUJZMXV6TVhzT2V4TnBzYkZ4TW9nZlB6ekVCV0VnMDdsVEhWb1FiZHY1ODNpMm1BcWZ5am9ySGRFRDBn?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Hostelworld Data Breach Exposes Guest Names, Phones and Bookings",
+   "source": "ShiftDelete.Net",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlpfallqVGVZVWQ3WDBPZHptdTZCNktmUk5Jb3NMQ2hUVXdiMmUyTkpfeDktT3hqcVc4TnRxRmlkQm1CbkFOV3RWcnlxUTNmWGVENWYzQ0tHX1hrUmQwTHNmcEdzS0tFa0dfVEI2SEg1S183ajFjSlRXVnZ2TWRzZlBhakFVdw?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Hostelworld warns users a data breach may have exposed guest booking details",
+   "source": "TechRadar",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcklNV3E2MWVub2R1MmNMdGxaQ1FZYmliT0NTenR2Ymxzc29VWEJRcG9zRkk0QnFfZVgxX2htRUpqOEFsTnZJSVFPQ1BnY1dSeWZLcXhGUWtadHV1NExNcmxPVlBIclJnWjNqVDhjaUNQSk5JM2xYVU0yQWx3bjI4TU9xcGFBZXlXWmQ0bC1OYkdDczRERG9hY2FpcUhsU0J2SzExX09Uc2dlZ0phNVV0aEZta1E5dw?oc=5",
+   "topic": "Hotels"
+  },
   {
    "title": "Reservation Scams: How Hacked Host Accounts Target Guests",
    "source": "RSU by PriceLabs",
@@ -17,13 +38,6 @@
    "topic": "Travel"
   },
   {
-   "title": "Two New Hawaii Hotel Data Breaches: You Didn’t Even Have To Book",
-   "source": "Beat of Hawaii",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTU9OaklSSW53NEU4LTVKeVlCd2xqX0hsNXNiNjhQQmZpOU1fY3ROUXc2SFVxRU1iemVfVGlScUxFWXpVVWxGYVBmVlUyYWtJckZ2YmRfeldsdlJDWnhtZmF2Nzh1TFlLR3pQTVp5VHlKQ3dDOE1pUjcxRV9Zd1ptd1VFR3ZoWVZQUXR2QXJmZXhlQQ?oc=5",
-   "topic": "Hotels"
-  },
-  {
    "title": "Saratoga Casino data breach exposed social security numbers",
    "source": "The Daily Gazette",
    "date": "2026-12-15",
@@ -35,6 +49,20 @@
    "source": "The Caterer",
    "date": "2026-12-15",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjFOcm1NNWkwaGxZamQtVEZYeEJvSUo0RW4zRlRUOHdVLVdxY3RneE1pZTFVYXNMTF9aRXpiRjVlSHRjMHpLb1NMSDJRZkJudGhVQXIyakFnc1hERlVNUUUtbDVlM29RRDJNXzZRbGxJY3FoNGw3QmhKZjFtQ2xwRGwtY2tndFg0NU5aemFjSHJqMEtnTm51SUdMOXdyQQ?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Two New Hawaii Hotel Data Breaches: You Didn’t Even Have To Book",
+   "source": "Beat of Hawaii",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTU9OaklSSW53NEU4LTVKeVlCd2xqX0hsNXNiNjhQQmZpOU1fY3ROUXc2SFVxRU1iemVfVGlScUxFWXpVVWxGYVBmVlUyYWtJckZ2YmRfeldsdlJDWnhtZmF2Nzh1TFlLR3pQTVp5VHlKQ3dDOE1pUjcxRV9Zd1ptd1VFR3ZoWVZQUXR2QXJmZXhlQQ?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "HFTP Urges Hotels and Travelers to Guard Against Reservation-Based Cyber Scams - By Robert Firpo-Cappiello",
+   "source": "Hotel News Resource",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aQXVKUHpNRWdmSXpvYk1XeEEwdGdZU3ExcmFDb2hLajZ6RVgtdWRUZmJ4RThFejcxSGdvbHlObzlsVjJSUVpzOG9JNDNKUlNNMFNROVZvX25VTEVSUExSTnZB?oc=5",
    "topic": "Hotels"
   },
   {
@@ -52,38 +80,24 @@
    "topic": "Reservations"
   },
   {
-   "title": "Cendyn Data Breach Exposes Hotel Guests’ Reservation Details",
-   "source": "Claim Depot",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14SmZadVNYdlFoRXRkRjB2NWNmUVdfVThzOXdhcWtnd2FiY0hIYkZWeUt2RDNwWG1fZkFPT3piLVB0OFh2LVBrZGdvcXRjMUdyU1ZYOHRTcnpMeUlPSVphRUJiSQ?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "HFTP Urges Hotels and Travelers to Guard Against Reservation-Based Cyber Scams - By Robert Firpo-Cappiello",
-   "source": "Hotel News Resource",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aQXVKUHpNRWdmSXpvYk1XeEEwdGdZU3ExcmFDb2hLajZ6RVgtdWRUZmJ4RThFejcxSGdvbHlObzlsVjJSUVpzOG9JNDNKUlNNMFNROVZvX25VTEVSUExSTnZB?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "WARNING: Hotel Booking Confirmation Phishing Scam Via WhatsApp Messages",
-   "source": "LoyaltyLobby",
-   "date": "2026-12-13",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVmxhNUFDREpoTFYyRXJkcEVMS0hOMzhtbTUzaXRwaFlNZXl3ZVZHWkJ6X01fSmJ2X2d3SUZjRzFWWW5oWEV3NngzRG05Z3ZtYlpvaDRzYk9aMVhlT1laejVTaXpzM01BdkdQUFl1RjBnQTRGYTZ5akFnRk9YdVpENjI1bXlOem8zVU9sMFEyY0l2NkVnZWxtZk1NVm5JSmhYTWd1eDdkS1FJekU?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "News | Hotel operator Pyramid discloses data breach",
-   "source": "CoStar",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMkhHb1g0em05cUtoNTFqMFE2U18xQmE2b2Y3dUZyMUxMVm1xMEtJVFQtdjh4ZGUyS2tteE1rU0xkUk1RU0FhNWF2WEs3Vm4zdkF1RnlaLVpjX0g0U3poQXdxcERqenNvRUtUZ2xtQnhObWVnSlFEZ3hpQk1vN2FNZVdmMEhsSXBwRG93bGpn?oc=5",
-   "topic": "Hotels"
-  },
-  {
    "title": "Delta Air Lines sued by customers after alleged data breach",
    "source": "11Alive.com",
    "date": "2026-12-09",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTHdHNXh1bUVqQ05NX3pTaklZd0NFZ0lnRWF1UWxfbzV0aE4tMkhxdmJndU5fQ0s4UmpjcHdQVHpPWGVMVkR1UWY2VTQ0QnNPX3NhdEdpMlZRZUVGaHRKUGxXUVdvM2VBZnNxSEw5RXlNQUxsOTV4a0pUa2RSUFJJU3ZqNy1yTmpmN2YzYmNUMGM4cGxOQ3ZuWTA5X0xTaGI2aDVTLVd5TWE3UzZtUHIxVzZtSlpkcjBpY2QzT0JKNmJ4VmNNR3c2NnhIaHM4YnFnYjFlNw?oc=5",
+   "topic": "Travel"
+  },
+  {
+   "title": "Class action lawsuit against Delta claims airline failed to protect personal data from cyberattack",
+   "source": "Atlanta News First",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeTNrV0JrUmMwUU5RWHI1dG9CalVvSmJKblFLYVBjMGk1TlFyZWFsRnRkaUtyWVhrblZ2S0FIblVTanU1THNIdEZkWDdUdFVEamFucVp5Z0h0MnZ2cXF0NjJPV1dZc2lVQldGdXJ3UF9Hejd5MUFPSU4zQ2NRcDA2OGFqQXVDa0dONjNOWlZCcjJGUU1CSDA2Sm9zZUpmZHhRQk5UZHBUd3V1SUx6VDE2aU14UFVVVUNvRUxCR2dPY0xOZ25KdkxSZWlaZWZKaUhs?oc=5",
+   "topic": "Travel"
+  },
+  {
+   "title": "Delta hit with 2nd lawsuit in days, this one focusing on cyberattack",
+   "source": "WRDW",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSGxnN1FqelpvdDV3c29UZzI1Vjl6c2NmbXVKUkNfUjhUZS1KWFBmdXBET1VtUTh2ZXN3TWNqd0dKc2FlRTVHMlM5bWFEZFFBa1B1a1JjQ0VuLUdUVTR3ZHZDYWlGdkVEN2Q5LWhLeUh4VkxuZFVoZ1ZGWkxWbklxWVNGOUwtaVNNU1cwaWJVaTdnWFNGNUlBUTFB?oc=5",
    "topic": "Travel"
   },
   {
@@ -94,13 +108,6 @@
    "topic": "Travel"
   },
   {
-   "title": "Wake Forest–Miami Ticket Deal on Facebook Raises Scam Fears",
-   "source": "Hoodline",
-   "date": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGx6eDZmWERRQU9HaFg0MzdZU29LeTB3eXZSQ3JhZ2JlUnhkWmM2Rm4zcFBOYmhSbHZhVHpPcmNHTHlWcS1kR1FfYzh0X285YVU5djgxbExqd2QxMjZ4RzIzZGVhM0hLUmhFREhhZGlkZUNuZjJBV2xSVlNBN1dyRFdjWXZ6NGJSWldxMHNCRjgzaGEyNlhrODdWcWV0cVVtei11a0NoT3l5QWxkUTY4?oc=5",
-   "topic": "Events"
-  },
-  {
    "title": "Delta Hit By Data Breach Suit Following Passport Number Leak",
    "source": "Bloomberg Law News",
    "date": "2026-12-04",
@@ -108,11 +115,11 @@
    "topic": "Travel"
   },
   {
-   "title": "Was TSA Hit By A Cyberattack? What We Know About The Reported Outage",
-   "source": "Coinpedia",
-   "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQjBGYXNzb1BOcnlDcF9XUXJIVTdmWkhNMjFNWEFJM2ZoZnZtSE9ONl84QzJPSHFxXzJtY01NLWlxc3hVelV2QjdDRFpVc0UyQkRIWjBYNnJxSF9DN1F2bzNEdjNqMjZDRncyNEl3eHJsYzBrZHJ4Q0NaaXM1RkM0RDRzZHZITVpOc3RHdm5JWmcyZHhXLTQ1Q2ZnRGdqQUxxTHprT0E2SlJrdEXSAbABQVVfeXFMUGwxM1dNMElYRTFxNDc0a2c2Snc3RUtJMkFxWXd1dVhGaWlwa0Z6cmFlNE9GdVJ0V3AweUM3LWdNdXJEa0RCYjJyZ3pUNUpwb1FIanEtWHRLVVA5UWJCczlFazBRWDFrT3E3YllpbmlabExTeVZGb0pPd2hKdzVxR0k2Smp3Ymw0MzEzN25MOEQxT01iU1pVQzBWUDlqUDJqMzRsSVlXQmdVcHdiR01TSmw?oc=5",
-   "topic": "Travel"
+   "title": "Wake Forest–Miami Ticket Deal on Facebook Raises Scam Fears",
+   "source": "Hoodline",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGx6eDZmWERRQU9HaFg0MzdZU29LeTB3eXZSQ3JhZ2JlUnhkWmM2Rm4zcFBOYmhSbHZhVHpPcmNHTHlWcS1kR1FfYzh0X285YVU5djgxbExqd2QxMjZ4RzIzZGVhM0hLUmhFREhhZGlkZUNuZjJBV2xSVlNBN1dyRFdjWXZ6NGJSWldxMHNCRjgzaGEyNlhrODdWcWV0cVVtei11a0NoT3l5QWxkUTY4?oc=5",
+   "topic": "Events"
   },
   {
    "title": "Live Nation Data Breach Affected 1,394 People, State Filings Raise Notification Questions",
@@ -126,13 +133,6 @@
    "source": "Nacionale",
    "date": "2026-11-22",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTWF2dWVsWFJBZVUzRzJBVE0tOUJFMFNacW1wdlB4cnNLdU1XRzJObnFlY3VfRG5aVGNnLXA4Y2k3VEtMYWJxcklzcklKYjJnVTlENlZYa1Q1R0xLSm42LUI4THZab1RzcElIV2ZjcXBxMFJ4ME5pNEJMVjFzQlFxSk5ocmhhYXBXbFVTc2VxcEgtdktmbEtLT1dJcWxValBIYTJoTWxZYVZHZG92cF9hdDM5Mkk5UQ?oc=5",
-   "topic": "Travel"
-  },
-  {
-   "title": "Outages at FAA, Microsoft, United Airlines and Other Firms Prompt Question Over Coordinated Cyberattack; Dispatch Analysis Says Probably Not",
-   "source": "Avi-Go",
-   "date": "2026-11-21",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CX1BacG5SRTNBN3lpYU9JN0Jpc0JnMU8wOVlLalBxeFlibkNuRC1nOUpwbTNDVlF6V0dFZVkxQXRPMjZMS210X00xTVpqVVozc210clBvdFVWUEhFTWRsN3dxX0dFcG03LUVBWWRtNU8tNzQ?oc=5",
    "topic": "Travel"
   },
   {
