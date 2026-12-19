@@ -1,13 +1,48 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "region": "US",
  "items": [
+  {
+   "title": "BTS tickets stolen from Ticketmaster accounts; at least $5,000 lost to scammers",
+   "source": "The Straits Times",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVNfdUtzUkU4X3RqbU11RnJtR2FyOGdWaDdNRVpHWVZZbVJKYzBPS1lKZm5UcE1LRUF5R1hLdi15cVhLMVpZN3ByZHA1TTRnQ0RZV2d5YVpFQ1c3ZzlaN0JPaW1oQ1lPM2JoVDJVZUZXTVYwTlN3UEtDSnNDWHJzbzY2MUFpYU9GOXh2T3dhdUUydjJUaFJ5SXZaaUR2WlhQOHFBSGgyb2p1aEUxRmhrV0FqVV9RUQ?oc=5",
+   "topic": "Events"
+  },
+  {
+   "title": "Scammers posing as buyers steal BTS concert tickets from Ticketmaster accounts; at least S$5,000 lost",
+   "source": "CNA",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUd5dE44Yl9FaWRseENlaG9HdHluNzRTRkNGX3BDWk5FdWRJdGRXWXVTVVBtVXhDZzhCNFFwdUxxblkzX2sxd3BGejdrMTBWRHNHVjZ5X3BCODIzNzF6RGppb3o5a0ZoTm5BMVp3WGtaNXRQWkE4TlVxdGIzcGpnQ21qSWRObHBSWVZKTTFBQQ?oc=5",
+   "topic": "Events"
+  },
   {
    "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
    "source": "Bitdefender",
    "date": "2026-12-18",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ3VlaXR6NGt4U3pXME5yR0FhR2c0XzhEdzlmMkVFMnV5RzlZR1JJNUFETVpGRk4xQkNQN3poNWtSTDFtVkxTYklxazdnRzkyUVV3SXZQXzJtSWVfeWNFblFwUHBjMlNvMlltWTAxLVVxdXN6eWpxNzQ5NDJWN2RYSUw0a2hCR1d6Y3Z6ekZ2aHl4U2FTQkpFRkd3?oc=5",
    "topic": "Hotels"
+  },
+  {
+   "title": "Hostelworld data breach exposes guest bookings and fuels WhatsApp scams",
+   "source": "Beinsure",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWJGN1hWRVBsOGlkRkFieUFPaFhBanpabWpxUTMxOWxieGxPdlAyTGJrV2lsVjRpem9yY0kwWVctMFFmZDNZc2lpNFdFaEFUVW1JeG9xY0RfNWFFYkdOSVBVb3YyUHkwS0YwY2NfaWp2UnQyangtMUt2Q044RlNEdTdjYWZsVm9SWHliQ0xUbkdlVTRKVDhwVkdJSml3X1U?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Hostelworld warns users a data breach may have exposed guest booking details",
+   "source": "TechRadar",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcklNV3E2MWVub2R1MmNMdGxaQ1FZYmliT0NTenR2Ymxzc29VWEJRcG9zRkk0QnFfZVgxX2htRUpqOEFsTnZJSVFPQ1BnY1dSeWZLcXhGUWtadHV1NExNcmxPVlBIclJnWjNqVDhjaUNQSk5JM2xYVU0yQWx3bjI4TU9xcGFBZXlXWmQ0bC1OYkdDczRERG9hY2FpcUhsU0J2SzExX09Uc2dlZ0phNVV0aEZta1E5dw?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Flight Centre Travel Group (USA) Inc. Data Breach",
+   "source": "Federman & Sherwood",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcTBQelZGNEIxSXJHZ1Vlb0pJMkVydGJkTUptQ2JDdXUtZXBCSHU3SFpJNXpmMW8zdk8yVnNEVVFySVRhaHNid2ItdTBncUNsNXlLSW9rVXlrbDhYXzZndTJyZjhlUFlXa0NBOW9IYWNJdEpJN3NXQTlUVXFLbUhEbVlCWjRpV1k?oc=5",
+   "topic": "Travel"
   },
   {
    "title": "Hostelworld says hackers accessed guest bookings as scams hit travelers",
@@ -31,20 +66,6 @@
    "topic": "Hotels"
   },
   {
-   "title": "Hostelworld warns users a data breach may have exposed guest booking details",
-   "source": "TechRadar",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcklNV3E2MWVub2R1MmNMdGxaQ1FZYmliT0NTenR2Ymxzc29VWEJRcG9zRkk0QnFfZVgxX2htRUpqOEFsTnZJSVFPQ1BnY1dSeWZLcXhGUWtadHV1NExNcmxPVlBIclJnWjNqVDhjaUNQSk5JM2xYVU0yQWx3bjI4TU9xcGFBZXlXWmQ0bC1OYkdDczRERG9hY2FpcUhsU0J2SzExX09Uc2dlZ0phNVV0aEZta1E5dw?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "Hacker Linked to Ticketmaster Snowflake Breach Pleads Guilty in 165-Company Attack",
-   "source": "TicketNews",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGJiLWpwS2RrN0oyNDhmWDZ4YTg5c2FyMmlkelFiVDhINDVhLUNqWFZ2ODhPaS1IbkxOdmNxaTlGazhnNVA3MFVkU0tRUzROR3IwQTBfNjVscHZDa1lXbWZna2FrVExLOFVzbWRwel9HOTRBaDExOGZ6dmI1YlJNMDdQNVcxS2l2UTkyVjAtenpOYl9kTHJMb2Z3TzRMTUxiV2ZnOGIzSmxOWXh4SENuWlBia1phb2U1dHc?oc=5",
-   "topic": "Events"
-  },
-  {
    "title": "Reservation Scams: How Hacked Host Accounts Target Guests",
    "source": "RSU by PriceLabs",
    "date": "2026-12-16",
@@ -63,13 +84,6 @@
    "source": "Beat of Hawaii",
    "date": "2026-12-15",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTU9OaklSSW53NEU4LTVKeVlCd2xqX0hsNXNiNjhQQmZpOU1fY3ROUXc2SFVxRU1iemVfVGlScUxFWXpVVWxGYVBmVlUyYWtJckZ2YmRfeldsdlJDWnhtZmF2Nzh1TFlLR3pQTVp5VHlKQ3dDOE1pUjcxRV9Zd1ptd1VFR3ZoWVZQUXR2QXJmZXhlQQ?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "Saratoga Casino data breach exposed social security numbers",
-   "source": "The Daily Gazette",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVptbkFaeHRwN1BMRTVsNTlvNEs5YmZCaDF6S0tIc1ZqeE81a004MXlNZ2d1RXZ6NGZPcnc5Y1NqY2d5cUtXd21MQWxLMGFsd19uTzdEeWV1ejcxNVhna3gyWWxBRW95bUNnME5SOHF0cTk4VlZsM212OHFtREd0RVVUbjZMWmR3V0cyM003dUN3M0M4bGJSb3lLN241cUJXRDhWSTB1dkU5VmxqRDd0cndWTE9udXhxMklHZU1wWnM2Q0Q4?oc=5",
    "topic": "Hotels"
   },
   {
@@ -127,20 +141,6 @@
    "date": "2026-11-21",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CX1BacG5SRTNBN3lpYU9JN0Jpc0JnMU8wOVlLalBxeFlibkNuRC1nOUpwbTNDVlF6V0dFZVkxQXRPMjZMS210X00xTVpqVVozc210clBvdFVWUEhFTWRsN3dxX0dFcG03LUVBWWRtNU8tNzQ?oc=5",
    "topic": "Travel"
-  },
-  {
-   "title": "US may be staring at another nationwide flight shutdowns, and it has nothing to do with outage or cyberatt",
-   "source": "The Economic Times",
-   "date": "2026-11-21",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRmpyRTl0blRjX2tIVVRRdWRMcmhHOV81VVBON2k4U1BUdG5hdjRhaGhPbzByZTdTczViTlZqZUZTN1lxX09VNDg4YzM2M0FlNHJpai1PYUt0YnpuSG11RzYzdVpQekNnenBPLWh3Um52QnA5NW1YdERnQ1Z5b3M1ZTVOYWh1SGFWWnFvaGs2dW01VGNnMW9yaTNoSUJrb1lvZkd3alVoQ1Z2dDFrZlRteGxvNFc2MEdJV256TGJhU1o3THJfZmJDMzVxUnZtNUtQMnV4SEdCaWZGbE9ZMll3SGFralBzOHNmRXBmalctS1ZzLUdRNm13VTFkZ2JmNGloQ2E3cWxQMl9wTWtOMW1BbUVGZEh4M19kNmR4b1R30gGjAkFVX3lxTE5qc29pZzB3bERvN2tuQV9pbVcybERZQ0dOMzloRU1CUC1WR3VrckhvLVFVZkZWOFRBOFhoWl9qU2NneDZpOHNlSG0wRXZydkFaakZ5RC1GeTNCV1A1NUdmd3dhRlpiVFpiZ3Bidmp5eHJLaDR2clRURkd1TDRLYmNUUHZzZm45d3pROTdJcFZ4UkZsZV91cDhRcUpwS0Z5S2ttMDZ1UDNiMDVQV3paZnBRVHlqcEFIZHlIZzJyMXVaVEVjVzlOQ2FmTmNiTkczN2lQRERCbW40eG9zS0hLa25Zc2VTRGVwX1BPYVhmZXRuakcxYzFUNi0xcmFHN3NBTXAtN1gwb25yQzc5a19BVTdWd2VKdTJqUHE5TWtOQ0NhY1gzYw?oc=5",
-   "topic": "Travel"
-  },
-  {
-   "title": "StubHub International Confirms Authorities Notified Following Customer Data Breach",
-   "source": "TicketNews",
-   "date": "2026-11-20",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwR2xsYmtxdFZXUlg2X1FjbkE0MVRMV0FfcllhVFVYZ2NpSlBXN0lmaWdjX1otRV9QdG1VdGVhZ01MeW9MQ0xQZS04dGY0elp4MGs2RWFEZE9udURiaTVrS1pWbFRRTGEzaGZxbWNvZXlHdFNCTUUwSEdzYUdkN1k?oc=5",
-   "topic": "Events"
   }
  ]
 }
