@@ -1,6 +1,6 @@
 {
  "note": "ETS tally of hospitality data breaches (hotels, travel, reservations, events) reported or claimed in the U.S. or at vendors serving U.S. hospitality. One entry per incident; a vendor breach counts once. 'auto' entries were added by the daily news bot.",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "incidents": [
   {
    "year": 2026,
@@ -168,6 +168,17 @@
    "detail": "Hostelworld says hackers accessed guest bookings as scams hit travelers",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZjFVa0lNWG5KQnc3blRNUElVbFZ3ZlZFa011dWVtTlVxbTROSlY5RFlBa3ZLOGlxRGdaQ0RLbmprQlRBakxTZUtFaUVFT1REMlM2eGVOczJ4MTRpZUJZMXV6TVhzT2V4TnBzYkZ4TW9nZlB6ekVCV0VnMDdsVEhWb1FiZHY1ODNpMm1BcWZ5am9ySGRFRDBn?oc=5",
    "source": "MLQ.ai",
+   "auto": true
+  },
+  {
+   "year": 2026,
+   "date": "2026-12-21",
+   "org": "Massive",
+   "topic": "Hotels",
+   "status": "reported",
+   "detail": "Massive data breach at luxury hotel chain: 70,000 people affected, attackers demanded ransom",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjJnbkt1LUs2VFdBcjRRLXU3WTdIR2J5bVpxWnY1ZWhaYS1tX2V2bmFFU3ZvR1J3eDBoN0pyOHEtMHlpNjVkUVlxeEY2anJwbGV3UFphblpoWnlobGlvaXNQVEhCVWVqdEtQT1lIbWFFNTI4UFBVMGhBSHdFNDY3U0ZZcVpTVWZX?oc=5",
+   "source": "Haberler.com",
    "auto": true
   }
  ]
