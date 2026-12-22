@@ -1,6 +1,6 @@
 {
  "note": "ETS tally of hospitality data breaches (hotels, travel, reservations, events) reported or claimed in the U.S. or at vendors serving U.S. hospitality. One entry per incident; a vendor breach counts once. 'auto' entries were added by the daily news bot.",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "incidents": [
   {
    "year": 2026,
@@ -179,6 +179,28 @@
    "detail": "Massive data breach at luxury hotel chain: 70,000 people affected, attackers demanded ransom",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjJnbkt1LUs2VFdBcjRRLXU3WTdIR2J5bVpxWnY1ZWhaYS1tX2V2bmFFU3ZvR1J3eDBoN0pyOHEtMHlpNjVkUVlxeEY2anJwbGV3UFphblpoWnlobGlvaXNQVEhCVWVqdEtQT1lIbWFFNTI4UFBVMGhBSHdFNDY3U0ZZcVpTVWZX?oc=5",
    "source": "Haberler.com",
+   "auto": true
+  },
+  {
+   "year": 2026,
+   "date": "2026-12-21",
+   "org": "Dan Hotels",
+   "topic": "Hotels",
+   "status": "reported",
+   "detail": "Dan Hotels Says Customer Data Exposed in Supplier Cyber Incident…",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYjJpazZtUlFrbTJienhrS3VmOU5kVjZPS3lDNVJLYUtiT21pZTFLaE82TU1EYUFWWjBMTE1mWTBLVFJlUUtUT25udXhIa3A2UGdfVXduY3BDZVBtUVg4ei1OaURtSjhJa0VXUnk5NjNrUk1YbWg5V3dkMVkzZVQ2WlduRl9WakxIaUFMbg?oc=5",
+   "source": "JFeed",
+   "auto": true
+  },
+  {
+   "year": 2026,
+   "date": "2026-12-22",
+   "org": "GS Group's Parnas Hotel",
+   "topic": "Hotels",
+   "status": "reported",
+   "detail": "GS Group's Parnas Hotel suffers repeated personal data breaches as executive compensation rises 59%... What about CEO Yeo In-chang's responsibility for security?",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TdEhXLVd6TWx4SnRzcWtDOUFIY3oyX3ZOTXZiVVNVZ2djWnpUa1pjSG5DZ3BPalRKY3hWQlFjaGItcFdYT0ZzUGRzSkM?oc=5",
+   "source": "뉴스필드",
    "auto": true
   }
  ]
