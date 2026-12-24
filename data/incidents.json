@@ -1,6 +1,6 @@
 {
  "note": "ETS tally of hospitality data breaches (hotels, travel, reservations, events) reported or claimed in the U.S. or at vendors serving U.S. hospitality. One entry per incident; a vendor breach counts once. 'auto' entries were added by the daily news bot.",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "incidents": [
   {
    "year": 2026,
@@ -201,6 +201,17 @@
    "detail": "GS Group's Parnas Hotel suffers repeated personal data breaches as executive compensation rises 59%... What about CEO Yeo In-chang's responsibility for security?",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TdEhXLVd6TWx4SnRzcWtDOUFIY3oyX3ZOTXZiVVNVZ2djWnpUa1pjSG5DZ3BPalRKY3hWQlFjaGItcFdYT0ZzUGRzSkM?oc=5",
    "source": "뉴스필드",
+   "auto": true
+  },
+  {
+   "year": 2026,
+   "date": "2026-12-24",
+   "org": "Experience CRM",
+   "topic": "Hotels",
+   "status": "reported",
+   "detail": "Experience CRM hacked: hotel bookings exposed",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVU9tMWdhanV3VzdXWmxwVDE4OVkwOXA5bkVGLTkyNzNubXd0YUV2UTdBNEcxSC1hNGZPNGd5M29QQVlRQ1RIenNaZWF6RXcxRDVRQkp5X210U2JGTGJBbTNEUmprUFBJNm5UMEJSVHZsRTEyS2tkRWNVNGZWb2tpXzd5ek9ObDk0MjM2aUhaSGVQQXhuR2ZEOFNqa1daQ3plYVFkVlY1cjAzdkNzWldaN0hLcmkxSFNPRmpF?oc=5",
+   "source": "French Breaches",
    "auto": true
   }
  ]
