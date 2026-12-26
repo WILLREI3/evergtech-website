@@ -1,6 +1,6 @@
 {
  "note": "ETS tally of hospitality data breaches (hotels, travel, reservations, events) reported or claimed in the U.S. or at vendors serving U.S. hospitality. One entry per incident; a vendor breach counts once. 'auto' entries were added by the daily news bot.",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "incidents": [
   {
    "year": 2026,
@@ -212,6 +212,17 @@
    "detail": "Experience CRM hacked: hotel bookings exposed",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVU9tMWdhanV3VzdXWmxwVDE4OVkwOXA5bkVGLTkyNzNubXd0YUV2UTdBNEcxSC1hNGZPNGd5M29QQVlRQ1RIenNaZWF6RXcxRDVRQkp5X210U2JGTGJBbTNEUmprUFBJNm5UMEJSVHZsRTEyS2tkRWNVNGZWb2tpXzd5ek9ObDk0MjM2aUhaSGVQQXhuR2ZEOFNqa1daQ3plYVFkVlY1cjAzdkNzWldaN0hLcmkxSFNPRmpF?oc=5",
    "source": "French Breaches",
+   "auto": true
+  },
+  {
+   "year": 2026,
+   "date": "2026-12-26",
+   "org": "Plum Village",
+   "topic": "Hotels",
+   "status": "reported",
+   "detail": "Plum Village Warns Retreat Guests After Booking Data Breach",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUtHajUwUl9aTEF2TkZ6TUlWbGRGV1RxeDdZNlhieXZoNDQtLWtIcHFoVV9sR3NVVGVsVjhxQWpubU1uRERGVlQzQVBqVXVaZVZDb0p3WngzRUdXbXJUdG5tdWpWYkduc2VnMXZHNXh0d3RxUG80Q1QtTzBBYzgtSw?oc=5",
+   "source": "World Religion News",
    "auto": true
   }
  ]
