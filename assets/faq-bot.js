@@ -7,7 +7,7 @@
   if (!base || base === '/') base = './';
   var home = function (hash) { return base + (hash || ''); };
   var CALL = '<a href="tel:+12012280411">(201) 228-0411</a>';
-  var MAIL = '<a href="mailto:angel@evergtech.com">angel@evergtech.com</a>';
+  var MAIL = '<a href="mailto:hello@evergtech.com">hello@evergtech.com</a>';
 
   var FAQ = [
     { id: 'what', q: 'What does ETS do?', k: 'ets services service offer company business provide',
