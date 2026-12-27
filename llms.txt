@@ -1,6 +1,6 @@
 # Evergreen Tech Services (ETS)
 
-> Evergreen Tech Services is a U.S. hospitality technology consulting and managed services firm. ETS runs managed IT, cybersecurity and practical AI for boutique hotels, hotel groups and event venues, with 24/7 monitoring and support. Based in Jersey City, New Jersey, serving properties across the United States. Phone (201) 228-0411. Free technology assessments are offered at https://www.evergtech.com/#assessment.
+> Evergreen Tech Services is a U.S. hospitality technology consulting and managed services firm. ETS works on the owner's side, running managed IT, cybersecurity and practical AI for independent (including boutique) and franchise hotels, multi-property owners, management companies and event venues, with 24/7 monitoring and support. For franchise hotels, ETS helps owners meet brand technology standards and PCI requirements and manages vendors and costs. Based in Jersey City, New Jersey, serving properties across the United States. Phone (201) 228-0411. Free technology assessments are offered at https://www.evergtech.com/#assessment.
 
 ## Services
 - [Managed IT and support plans](https://www.evergtech.com/#plans): network, guest Wi-Fi, PMS and POS integration, help desk and 24/7 monitoring for hotels and venues.
@@ -8,7 +8,7 @@
 
 ## Guides
 - [Hotel cybersecurity: why the front desk is your biggest risk](https://www.evergtech.com/hotel-cybersecurity-front-desk): the most common attacks on hotel front desks and how to stop them.
-- [AI for boutique hotels: where it actually pays off](https://www.evergtech.com/ai-for-boutique-hotels): practical AI uses for independent hotels, and which to skip.
+- [AI for independent and franchise hotels: where it actually pays off](https://www.evergtech.com/ai-for-independent-and-franchise-hotels): practical AI uses, what brand rules change, and which to skip.
 - [Event Wi-Fi checklist: 10 questions to ask your venue](https://www.evergtech.com/event-wifi-checklist): what event planners should confirm about venue Wi-Fi.
 - [December 2026 hotel breaches: what they mean for your property](https://www.evergtech.com/hotel-cyber-briefing-december-2026): monthly briefing on recent hotel cyber incidents and five steps to take.
 
