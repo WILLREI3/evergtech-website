@@ -60,8 +60,8 @@ def topic_of(title):
     return None
 
 
-def is_us(title, source_url):
-    if re.search(r'[^\x00-ɏ‐-›€]', title):  # non-Latin script
+def is_us(title, source_url, source=''):
+    if re.search(r'[^\x00-ɏ‐-›€]', title + (source or '')):  # non-Latin script (headline or source name)
         return False
     host = urllib.parse.urlparse(source_url or '').hostname or ''
     parts = host.split('.')
@@ -78,7 +78,7 @@ def keep(title, source_url, source=''):
         return None
     if not (SEC.search(title) or (BREACH_CTX.search(title) and DATA_CTX.search(title))):
         return None
-    if not is_us(title, source_url):
+    if not is_us(title, source_url, source):
         return None
     us_signal = US_WORDS.search(title) or US_BRANDS.search(title) or US_TRADE.match(source or '')
     # Hotel stories pass unless they are clearly about another country; travel,
@@ -145,7 +145,7 @@ ORG_PATTERNS = [
     re.compile(r"(?i:breach|cyber ?-?attack|hack|ransomware attack|cyber incident|security incident|data leak) (?i:at|on|of|hits|hit|against|affecting) " + NAME.replace('*?)', '*)') + r"(?=$|[ ,:;.!?])"),
 ]
 GENERIC = set("""the a an hotel hotels resort resorts casino casinos group global hospitality inc llc corp corporation co company holdings air lines airline airlines cruise cruises line travel international worldwide brands brand management partners""".split())
-NOT_ORG = re.compile(r"^(?:cyber\w*|hackers?|data|hotels?|airlines?|travel\w*|booking|bookings|scam\w*|police|fbi|ftc|tsa|report\w*|new|how|why|what|when|major|guests?|customers?|passengers?|travelers?|thousands|millions|breach\w*|ransomware|warning|alert|watch|lawsuit|class|second|another|two|three|top|this|these|experts?|study|survey|exclusive|update|breaking|video|watch|resorts?|casinos?|cruise\w*|airports?|events?|tickets?|state|states|federal|us|u\.s\.|america\w*)\b", re.I)
+NOT_ORG = re.compile(r"^(?:massive|huge|big|major|luxury|global|popular|famous|leading|cyber\w*|hackers?|data|hotels?|airlines?|travel\w*|booking|bookings|scam\w*|police|fbi|ftc|tsa|report\w*|new|how|why|what|when|major|guests?|customers?|passengers?|travelers?|thousands|millions|breach\w*|ransomware|warning|alert|watch|lawsuit|class|second|another|two|three|top|this|these|experts?|study|survey|exclusive|update|breaking|video|watch|resorts?|casinos?|cruise\w*|airports?|events?|tickets?|state|states|federal|us|u\.s\.|america\w*)\b", re.I)
 
 
 def org_key(name):
@@ -194,6 +194,8 @@ def update_tally(items, path='data/incidents.json'):
         org = extract_org(it['title'])
         if not org or org.lower() in excluded:
             continue
+        if not (US_WORDS.search(it['title']) or US_BRANDS.search(it['title']) or US_TRADE.match(it.get('source') or '')):
+            continue  # the count is U.S.-only: skip incidents with no clear U.S. connection
         key = org_key(org)
         year = int(it['date'][:4])
         if any(i['year'] == year and same_incident(key, i) for i in data['incidents']):
