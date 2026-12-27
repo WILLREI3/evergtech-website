@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "region": "US",
  "items": [
+  {
+   "title": "Beware of Vacation Rental Scams Before Sending Money for That Dreamy Delaware Beach House",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3FybnZuSEpVd1M1LWNuX0JLLUI0RmZ2a2JCUmJlbmxkdnVzZDdlQU9xbVg5S3VMTm9IbFJwXzZnYlJ6YlVoTzRGNUstY3hhN0ptUGtYd3lkM2xvOFdjLVhTbE9ya0dVMjFzSDdjTktMRnNzUEF4cFZ1TlZydXVFSnQzdTh0NHNrTzlraDJBbWd3QUQxdVJqT3VkWjdIVVBNVHp3dkpULWVwdzdWV3ZUR0tHOTFDVURtSWt4T21mb3FUSVoyXzRDekIyc1AxWEk?oc=5",
+   "topic": "Reservations"
+  },
   {
    "title": "Plum Village Warns Retreat Guests After Booking Data Breach",
    "source": "World Religion News",
@@ -32,7 +39,7 @@
   },
   {
    "title": "Experience CRM hacked: hotel bookings exposed",
-   "source": "FrenchBreaches",
+   "source": "French Breaches",
    "date": "2026-12-24",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVU9tMWdhanV3VzdXWmxwVDE4OVkwOXA5bkVGLTkyNzNubXd0YUV2UTdBNEcxSC1hNGZPNGd5M29QQVlRQ1RIenNaZWF6RXcxRDVRQkp5X210U2JGTGJBbTNEUmprUFBJNm5UMEJSVHZsRTEyS2tkRWNVNGZWb2tpXzd5ek9ObDk0MjM2aUhaSGVQQXhuR2ZEOFNqa1daQ3plYVFkVlY1cjAzdkNzWldaN0hLcmkxSFNPRmpF?oc=5",
    "topic": "Hotels"
@@ -95,9 +102,9 @@
   },
   {
    "title": "Delta Air Lines sued by customers after alleged data breach",
-   "source": "Yahoo",
+   "source": "11Alive.com",
    "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlZwNDZrRUMyTnp4MEdJOVdkZ0tZMl9QRHMtN1FmTkcwYUdpcC13OVgxQUIzWktBTi0wV2RmSzFRU29yMUltMmdHckxRaXZPVDkwMVFjNFV2b3hsa3poSkpUeC10NEdfNmZBbXBfOG1QaU9MaDBfYVQxVldZWkxrakdVdk9PdXl2OW9rSw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTHdHNXh1bUVqQ05NX3pTaklZd0NFZ0lnRWF1UWxfbzV0aE4tMkhxdmJndU5fQ0s4UmpjcHdQVHpPWGVMVkR1UWY2VTQ0QnNPX3NhdEdpMlZRZUVGaHRKUGxXUVdvM2VBZnNxSEw5RXlNQUxsOTV4a0pUa2RSUFJJU3ZqNy1yTmpmN2YzYmNUMGM4cGxOQ3ZuWTA5X0xTaGI2aDVTLVd5TWE3UzZtUHIxVzZtSlpkcjBpY2QzT0JKNmJ4VmNNR3c2NnhIaHM4YnFnYjFlNw?oc=5",
    "topic": "Travel"
   },
   {
@@ -126,13 +133,6 @@
    "source": "Hoodline",
    "date": "2026-12-04",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGx6eDZmWERRQU9HaFg0MzdZU29LeTB3eXZSQ3JhZ2JlUnhkWmM2Rm4zcFBOYmhSbHZhVHpPcmNHTHlWcS1kR1FfYzh0X285YVU5djgxbExqd2QxMjZ4RzIzZGVhM0hLUmhFREhhZGlkZUNuZjJBV2xSVlNBN1dyRFdjWXZ6NGJSWldxMHNCRjgzaGEyNlhrODdWcWV0cVVtei11a0NoT3l5QWxkUTY4?oc=5",
-   "topic": "Events"
-  },
-  {
-   "title": "Live Nation Data Breach Affected 1,394 People, State Filings Raise Notification Questions",
-   "source": "TicketNews",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzBGdEZJN19hVFVIeEZMVTV5SUZBS0l5dEZraG4xaWxCWWVfbTE0a1puSk1PM0xfZjNGRHdwNURzRjA4dWt6TlFkVjdaeVBYNXlMQkc3SkY2MDd3OURkam1yUGJYZnRnU3pfci15Zk5xU3llYklkUlBuSU9QVzJJdm1tLVJDY1NT?oc=5",
    "topic": "Events"
   }
  ]
