@@ -12,6 +12,7 @@
     if (/^tel:/i.test(href)) return send('contact_click', { method: 'phone', location: where, page_path: page });
     if (/^mailto:/i.test(href)) return send('contact_click', { method: 'email', location: where, page_path: page });
     if (a.id === 'ets-tick') return send('breach_ticker_click', { page_path: page });
+    if (a.hasAttribute('data-open-faq')) return send('faq_open', { location: 'contact_us', page_path: page });
     if (/#assessment\b/.test(href)) return send('assessment_cta_click', { cta_text: (a.textContent || '').trim().slice(0, 60), location: where, page_path: page });
     if (/#plans\b/.test(href)) return send('plans_click', { location: where, page_path: page });
     if (/forms\.gle|docs\.google\.com\/forms/.test(href)) return send('questionnaire_open', { page_path: page });

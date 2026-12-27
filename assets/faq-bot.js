@@ -35,7 +35,7 @@
     { id: 'support', q: 'Do you offer 24/7 support?', k: '24/7 24 7 support hours open monitoring night weekend after hours always',
       a: 'Our managed plans include 24/7 network, Wi-Fi and security monitoring. To talk with us directly, call ' + CALL + ' during weekday business hours.' },
     { id: 'urgent', q: 'I have an urgent IT or security problem', k: 'urgent emergency now hacked breach down outage problem broken help asap attack',
-      a: 'Please call us now at ' + CALL + ' or email ' + MAIL + '. If you think card or guest data is at risk, call first.' },
+      a: 'Call us at ' + CALL + ' during weekday business hours, or email ' + MAIL + '. If card or guest data may be at risk, say so at the start of your message so we see it first.' },
     { id: 'security', q: 'How do you protect a hotel from cyberattacks?', k: 'cyber cybersecurity security phishing hack hacking ransomware protect threat threats',
       a: 'We lock down payment systems, guest data and staff inboxes, train staff to spot phishing, and watch for threats 24/7. Read <a href="' + home('hotel-cybersecurity-front-desk') + '">why the front desk is your biggest risk</a>.' },
     { id: 'news', q: 'What cyber threats are hitting hotels right now?', k: 'news recent latest current breach breaches attack attacks hitting happening incidents watch threats',
@@ -126,6 +126,8 @@
     if (v) setTimeout(function () { input.focus(); }, 50); else btn.focus();
   }
   btn.onclick = function () { open(box.hidden); };
+  // Any element with data-open-faq on the page opens the helper (e.g. the "Ask a quick question" button)
+  document.addEventListener('click', function (e) { var t = e.target.closest && e.target.closest('[data-open-faq]'); if (t) { e.preventDefault(); open(true); } });
   box.querySelector('header button').onclick = function () { open(false); };
   box.addEventListener('keydown', function (e) { if (e.key === 'Escape') open(false); });
   box.querySelector('form').onsubmit = function (e) { e.preventDefault(); var t = input.value.trim(); if (!t) return; input.value = ''; ask(t); };
