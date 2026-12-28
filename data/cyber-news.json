@@ -1,20 +1,48 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "region": "US",
  "items": [
+  {
+   "title": "Stayed at a Hotel Recently? Watch Out for This Scam",
+   "source": "FTN news",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOblJ6LTBydTB6Qms1UC12TFRqMlNaSktUeWNvUFFZNjFXbEdyQTFrWTJSQ09OS3g5X1lYd3FsY29DSWVXNnI3U3VfSFhJWkg2UGZqRmNpTlNMTEZGb2hIVGtIWW15elphSzhQMUw0MnVmaTE1cHhkdlo5TE43b0sxQWEyeGc3c1RhRXd5ajRWTDRkQjNQNVJB?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Vail Resorts Suffers Data Breach, Staff Warned of \"Heightened Exposure\"",
+   "source": "POWDER Magazine",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZV3ZJdHN4dDhKTGZPNFR5VU9laGJVbjFLSkVHdnNqN0RiRlVkWDBJa3BfWWlTSm01d0hQS2NaZWY2YTVrMnlYdGJhNi1zck5sTUNRc0ZsZzNVV3EzTXMwLWV3?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Beware this cruise line email scam hitting Carnival’s Princess Cruises",
+   "source": "TheStreet",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS2c3OTF0d05BVGlXaTRUakRqYmVOeEJIajBHY185MGtuVjRCUDBUWFBRZUhYdzNPZndyNDU2UFFjaGtKTEI0bmtma1RTb2NWV2pxV3ZIOFV5bXRDeng2ZkU1eUdaSTRBQTVob0ZackpWX09sc096S0lrak0xOTFKRXF1SjR6eGVZdk8wSHhDNDZLNGZIekE?oc=5",
+   "topic": "Travel"
+  },
+  {
+   "title": "Princess Cruises warns guests over fraudulent payment emails containing booking details",
+   "source": "CruiseMapper",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZk1KdlFqM3R0LTBQbmJHNDZuQ2hXV0prX0FCd1didEt0cjExbGpzeFFkUXZQdjBQWlUzQkpSZXdEY2txSW4xeEVHZHZUNVlTS3ZtMlFfRU5ocHBxTUNpaFIxOVRIOTV2TEo1UHJWNGlHQ2Z3OHlkUnFyaG01NDluM3N5aVh2MExqUnBuM3g1Q1M5M3pFSHZMZ19DZF9NdldlZFE?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Vail Resorts Got Hacked: What Epic Pass Holders Should Know",
+   "source": "Teton Gravity Research",
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HYnIyQ21CRGV6UTBuMHNBLWYyWGhDN2FuZzYyVE8yRzEweXB1NUsxc3k0d0JZS3I4ZE5NcE8yZkVsamo1RVY0ak0zdDZNcDBRcmJQRllsMmRYV3VXVWRwWUtTUXVkYzltYXVsSWxISWxJdw?oc=5",
+   "topic": "Hotels"
+  },
   {
    "title": "Travel SIMs Raise Cybersecurity Risks for Hotels",
    "source": "Asian Hospitality",
    "date": "2026-12-26",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUlo3QzRfNklTeHk1aG9NUXlPSVd0QnRLSVV3eHNWUHA2OXZBSW5kMmMxQ3JUdnJEbmdrb1hTTllMUlNnSFBIaHhSaDR0Y0t5TGk3aXNYVndkeGpFYUZEVzVfdUJMaC1lQmNHVXFoRTFpTXJlcmVoZHJocm1ndnpuWVoyWjlidw?oc=5",
    "topic": "Hotels"
-  },
-  {
-   "title": "Beware of Vacation Rental Scams Before Sending Money for That Dreamy Delaware Beach House",
-   "source": "NewsBreak: Local News & Alerts",
-   "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3FybnZuSEpVd1M1LWNuX0JLLUI0RmZ2a2JCUmJlbmxkdnVzZDdlQU9xbVg5S3VMTm9IbFJwXzZnYlJ6YlVoTzRGNUstY3hhN0ptUGtYd3lkM2xvOFdjLVhTbE9ya0dVMjFzSDdjTktMRnNzUEF4cFZ1TlZydXVFSnQzdTh0NHNrTzlraDJBbWd3QUQxdVJqT3VkWjdIVVBNVHp3dkpULWVwdzdWV3ZUR0tHOTFDVURtSWt4T21mb3FUSVoyXzRDekIyc1AxWEk?oc=5",
-   "topic": "Reservations"
   },
   {
    "title": "Plum Village Warns Retreat Guests After Booking Data Breach",
@@ -35,34 +63,6 @@
    "source": "People.com",
    "date": "2026-12-25",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjVFSGRyUVFIdVhTLWE1cGYyTWFTaXRYNHhFT3ZHTmllWlpzc3loRGN0LTlOa1RobWlrQWtaYUNlWHNNdHRBa1FBdFFpU3dGSFR0RGJsVnlOU0t4MUxySFdRSmhXS0xvczFGb2xIMmQ1bUltYmwzekFHMEg0UFB0dzgtU19sSEZtT3cwRUw2TnIxdzVWd0M3eXhVdEwxMmE5eHVKQkRsSHlJcGM?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "Experience CRM hacked: hotel bookings exposed",
-   "source": "French Breaches",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVU9tMWdhanV3VzdXWmxwVDE4OVkwOXA5bkVGLTkyNzNubXd0YUV2UTdBNEcxSC1hNGZPNGd5M29QQVlRQ1RIenNaZWF6RXcxRDVRQkp5X210U2JGTGJBbTNEUmprUFBJNm5UMEJSVHZsRTEyS2tkRWNVNGZWb2tpXzd5ek9ObDk0MjM2aUhaSGVQQXhuR2ZEOFNqa1daQ3plYVFkVlY1cjAzdkNzWldaN0hLcmkxSFNPRmpF?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "Holiday cyber security travel tips: carry cash, skip hotel wi-fi, Smartraveller tells Australians",
-   "source": "Nacionale",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWmQ5b1dGbGJvNkRkTUJaRE9wc1VydE1QTjM4aks3SDBEVVJFTHNaSmlBNW9vdmVuYm5vOURaTmdmUk4tUWR5RjNHSUQ5Tkh2OERxc2VTbTdBdUtXNWk1dV9QYVRyeFVFNGNEQlBNNU9jbkx4ZVJjbmdHMmNEcTFudWVVX0R6MVVnYkR1cGczRVVkaEZMMmo3VE4zd1M0SGltQzluUjVZRmpzNDN5cGZkYTBYVnNfUjVXQk5nSTFlc1U4eHdtRGc?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "Current and former Vail Resorts’ employees should be on high alert following data breach",
-   "source": "VailDaily.com",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9xRFFqXzVhNVRjcWhFX3FSNlJqNUpaUmdKbEhOTTk1NC1zaTNUN2pHbnN2RzFrbXladUZXanNBY2lBWDQzVWJSMVpIUnBaVDFjTTNIYTN3YXRqZE4wOEU4cW9oTFIzRHdNblBKc19VbmZYNHNvOGtzLXJvWlJNQ0F1Z3JGT1ZrRks1M05HWXVtS0J0bnEtTDJzVGRYbmpNRzRlRkRuc1d0MFpvNGEwd0pvQjcybDFwakww?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "Vail Resorts Confirms Hackers Got Into Its Systems, Staff Warned of Payroll and Tax Scams",
-   "source": "SnowBrains",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tcUkwa0Z3NExJZ0FqZDZTcVlUeUxjcWZ3TE82SU14ekY2N0RxZk5xUWtpVWQ0WU1UdUVmeWhSbFBsUlpQY1BTd0VGSFNuWTQ3em1NSnIySERLUjVO?oc=5",
    "topic": "Hotels"
   },
   {
@@ -102,9 +102,9 @@
   },
   {
    "title": "Delta Air Lines sued by customers after alleged data breach",
-   "source": "11Alive.com",
+   "source": "Yahoo",
    "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTHdHNXh1bUVqQ05NX3pTaklZd0NFZ0lnRWF1UWxfbzV0aE4tMkhxdmJndU5fQ0s4UmpjcHdQVHpPWGVMVkR1UWY2VTQ0QnNPX3NhdEdpMlZRZUVGaHRKUGxXUVdvM2VBZnNxSEw5RXlNQUxsOTV4a0pUa2RSUFJJU3ZqNy1yTmpmN2YzYmNUMGM4cGxOQ3ZuWTA5X0xTaGI2aDVTLVd5TWE3UzZtUHIxVzZtSlpkcjBpY2QzT0JKNmJ4VmNNR3c2NnhIaHM4YnFnYjFlNw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaUlPSjM1YUVVY3VlQ2NET3JER3A0aERkQjJsWnY5SmlLcWNxb3FPNW9JM0t1bWxJOXlLdzVRNHdoVy1MZW9iWnZxbW92ZWZZb1ZYNXp1a255WVlKdmwyYXJrcm1HSURCNm5TYXYyaU1tc0JVWXBrMEdmQWFGZFBkYTI0VEtFY01EeTFnaA?oc=5",
    "topic": "Travel"
   },
   {
@@ -119,13 +119,6 @@
    "source": "95.5 WSB",
    "date": "2026-12-07",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ192enlDY3NMYnpOWEFqakFLbmFrbld1d3ltNVc0WWZNSW5fcFFOTnpYQmx2cDBXbXRpWVNISEJGYzJrNTFaLWw0YUZibHVxUHpkMnBzeEg4ZEp3RWFWR0Nfa3ZlQ1ZYWnY4M1JrRFNsTi1oM3NLaTdMX3lSbnNBanNHckRmWUxyXzRUcXF5SHBPZWNSbVUyWHBQSGZteThQWW1TVmxGa0gyaUhMQTJzMWo4TVgwZTc5NVBqSTd6eFRiRDJYeXlZRWtfX3MyN2NHWjlNSUl0TXJYQdIB7gFBVV95cUxNVmFVM0pEdzh4ODd2T3JBQ2ZsRmhRZzJ5OGFQbHFhdzdFZUFyWVE4a3NybzRsR1ZRT2c3NEliWVpJWGo3YndySnFadWNFV3JwVmpacTE0blVwZXlLSzR6UmtFZENHbGc2cmc4Y1JPYm1ZY3d0U2oxSEstUUR3NFRtOVV3UHJBODFGdE5hYzE3UWxjUEwwakk1NW5SbllmT25QVVBsdHQ2Y1FfYXhCUF9rWWZ3MzhtRXEzeHBaeG1LVGt0Nk43bVM1a0NwUHBTVDFxV3pqYmZuelJyLWY1d0VMdks1dE9tWG9kaVlfLUVn?oc=5",
-   "topic": "Travel"
-  },
-  {
-   "title": "Delta Hit By Data Breach Suit Following Passport Number Leak",
-   "source": "Bloomberg Law News",
-   "date": "2026-12-04",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHVwUXhSSkMtejVKbk5DRTYwV1VCaUk3dHkwYU1TdHFLS3lZZjNKS3pLSjJya1BMQ2ZZYVB1eVRxcjlkbzkzN2ZuakZJVVdCTFNIMjJ2T1N0eHI2OXRoWFZFSVVtdjFIVW40bmVBSkdmQkcwUmFDd3hNSTc0MW84a25ZMlBjbzRqLURnNlhVWlJobWNLQkxCd3lNb0dYSlVRVDY2Q1ZNWFFoTVU1eGxrX0R1RGRJUkU?oc=5",
    "topic": "Travel"
   },
   {
