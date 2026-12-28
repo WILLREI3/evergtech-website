@@ -157,7 +157,7 @@
         </select></label>
         <div class="vendor-note" id="vendor" hidden><b>Thanks, but this form is for hotels and venues.</b> We don't take vendor or marketing pitches here. If we're looking for a partner, we'll reach out on LinkedIn.</div>
         <div id="rest">
-          <div class="two"><label for="name">Name<input id="name" autocomplete="name" required></label><label for="email">Work email<input id="email" type="email" autocomplete="email" required></label></div>
+          <div class="two"><label for="name">Name<input id="name" autocomplete="name" required></label><label for="email">Work email<input id="email" type="email" autocomplete="email" placeholder="name@yourhotel.com" required></label></div>
           <div class="two"><label for="phone">Phone<input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(201) 555-0142" required></label><label for="prop">Property or company<input id="prop" required></label></div>
           <div class="two"><label for="role">Your role<select id="role" required><option value="">Choose one</option><option>Owner or asset manager</option><option>Management company</option><option>General manager</option><option>Operations or IT lead</option><option>Event planner</option><option>Other</option></select></label>
             <label for="type">Property type<select id="type"><option>Independent hotel</option><option>Franchise (branded) hotel</option><option>Hotel group or portfolio</option><option>Event venue</option><option>Other</option></select></label></div>
@@ -222,6 +222,10 @@
     var ph=$('phone').value.replace(/[^\d+]/g,''), dg=ph.replace(/\D/g,'');
     if(dg.length===10) ph='+1'+dg; else if(dg.length===11&&dg[0]==='1') ph='+'+dg; else if(ph[0]==='+'&&dg.length>=8&&dg.length<=15) ph='+'+dg; else return fail('Enter a phone number we can reach you on, like (201) 555-0142.');
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)) return fail('Enter a valid work email, like name@yourhotel.com.');
+    // business emails only: free and disposable inboxes are turned away with a phone fallback
+    var dom=m.split('@')[1].toLowerCase();
+    var FREE=/^(gmail|googlemail|yahoo|ymail|rocketmail|hotmail|outlook|live|msn|aol|icloud|me|mac|proton|protonmail|pm|gmx|mail|zoho|yandex|tutanota|tuta|fastmail|hey|duck|inbox|comcast|verizon|att|sbcglobal|bellsouth|optonline|cox|charter|earthlink|juno|mailinator|guerrillamail|10minutemail|tempmail|temp-mail|sharklasers|yopmail|trashmail|getnada|dispostable)\./;
+    if(FREE.test(dom)){ if(window.gtag) gtag('event','free_email_blocked'); return fail('Please use your hotel or company email (not Gmail, Yahoo, Outlook and similar). No company email? Call us at (201) 228-0411.'); }
     if(!$('human').checked) return fail('Tick the box to confirm you\'re a person.');
     // bot traps: hidden field filled, submitted too fast, or no human activity on the page
     if($('website').value || Date.now()-opened<5000 || !touched){ $('rest').hidden=true; $('ok').hidden=false; return; }
