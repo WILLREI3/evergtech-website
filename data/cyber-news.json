@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "region": "US",
  "items": [
+  {
+   "title": "37 Lodge: data breach at a hotel near Paris",
+   "source": "French Breaches",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc045RU5UVEI5cFgyRG54UC1rSURpMFFpaDZXbWNwUUpVWGR4OUgyRnJxSG9qd094QU01R041ektBemphNkhpMWdLQURkNklqMzBoRF80VFJpM1I5STFDcUNkVkdrakNLTnJiZUlGbFh5NUJRMjFVXzluZ2xRc0tFeDkzLXp6eGFJT3gwSnp1NXI3RjBKM08yMFZKV1BnUWNfdUtfS2sxZ2xoZkg1OXdj?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Lodge In Hotel Paris: booking data leak",
+   "source": "French Breaches",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa3ZoU1lvUEpKNWV4Umd1YllWdmxvdlNPSWhqdU1YaDlkSzF6MS1mVkIyUXpNNVZKSU1RaGppY2JkSkpWOUtNSEYtOVREOGU3OTN2QUQwSVRNU2tHZktoQzhsQlQ0Z3dDVWgyZXVsX1pEYW9GSVRONmJEaUhaTkVlWlhlRU1YWVNrX2lReDNiNHFMb2pLU0xZczIxNHhObGZDZGw0VDU3QmM2dw?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Hotel Guests Face WhatsApp Payment Scams After Data Breaches",
+   "source": "Asian Hospitality",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWR3RPbFNvRWJVWXhpLWJkbldrWTVHRk01X0xlTGY0dXhVSFVhNEJhaWxKUENCdWRQZHppSnFKNGJOYWhlNHJLSGNHb21FZHdxZzZORXUtMFhCWm1pZTBTTk5MLXVuTVNJWlFrWWM1S0V0c1pNNWNDamxfUQ?oc=5",
+   "topic": "Hotels"
+  },
+  {
+   "title": "Man Who Scammed $20K Out Of Luxury Hotel Faces Felony Charges",
+   "source": "Patch",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzIxUHZoUzI4MzlDbUo3QzNENjh3ZEs3YXE5NTFWV3Y0dzJfT0NuVVp2cS1STFRIal9kbFpzTEIyUmg5b3BVTERlRFBWd3lJZUFEazl3YjI0UHFJcGJSa05TaWIyS2ZaeWdXTndYZlNiT1ZfQmxYYnIzb2JjUks2NFduRkFwRUV2dGdSQWpMOFl1eS13azhCejdETkROTE3SAbQBQVVfeXFMTXFNRG9YcnpBVkJ1dno2R0Z5TDduSXFsT1NaZVVEVE14LTR5ZjNfX1N2SVJXa2lua2JkcXBXTnpucFJNY1g1R3p5QWVhRWlldFRXSGV2ekcwRm02UjdsWWpkZzBEYnBRWmFmUzJvbVRkdWhLM19yQzZTZzN6OHczZ2pQTXdPZHNMQ3h1Qi10OTM5UTlnVkZEYWx2ZzJkUE9sQ0VzcU82bXF5QjBLb3V0eU1BY1dC?oc=5",
+   "topic": "Hotels"
+  },
   {
    "title": "Stayed at a Hotel Recently? Watch Out for This Scam",
    "source": "FTN news",
@@ -31,38 +59,17 @@
    "topic": "Hotels"
   },
   {
+   "title": "Bilt status timing, Delta lounge rules and booking scam",
+   "source": "www.insideflyer.com",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHZ6dDBEUllHRl8tWnVPRVUybDNQd04xVWNnd3F1WGFpX2VIMEdRWUl5ekNLWjRuTUwyUWJOclFXNk1aM0hBQUFfeV8zcXBSTWF6U2hmNG1HSDVVQXNRMTBNRl9udDJUZmVPSFVpaHYzWjZYMHk5UWhvLTViVXdpWFptWW1PcVQyS2JIcENFZ1l0M3c?oc=5",
+   "topic": "Reservations"
+  },
+  {
    "title": "Vail Resorts Got Hacked: What Epic Pass Holders Should Know",
    "source": "Teton Gravity Research",
    "date": "2026-12-27",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HYnIyQ21CRGV6UTBuMHNBLWYyWGhDN2FuZzYyVE8yRzEweXB1NUsxc3k0d0JZS3I4ZE5NcE8yZkVsamo1RVY0ak0zdDZNcDBRcmJQRllsMmRYV3VXVWRwWUtTUXVkYzltYXVsSWxISWxJdw?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "Travel SIMs Raise Cybersecurity Risks for Hotels",
-   "source": "Asian Hospitality",
-   "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUlo3QzRfNklTeHk1aG9NUXlPSVd0QnRLSVV3eHNWUHA2OXZBSW5kMmMxQ3JUdnJEbmdrb1hTTllMUlNnSFBIaHhSaDR0Y0t5TGk3aXNYVndkeGpFYUZEVzVfdUJMaC1lQmNHVXFoRTFpTXJlcmVoZHJocm1ndnpuWVoyWjlidw?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "Plum Village Warns Retreat Guests After Booking Data Breach",
-   "source": "World Religion News",
-   "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUtHajUwUl9aTEF2TkZ6TUlWbGRGV1RxeDdZNlhieXZoNDQtLWtIcHFoVV9sR3NVVGVsVjhxQWpubU1uRERGVlQzQVBqVXVaZVZDb0p3WngzRUdXbXJUdG5tdWpWYkduc2VnMXZHNXh0d3RxUG80Q1QtTzBBYzgtSw?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "Hidden AI cyber threats put casino systems at risk, expert warns",
-   "source": "Macau Business",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0JKRUNTMENvSUwxSEh0LUVJSDZyWDlJRnFLQi1yNDNTRFNteUxvaG52Tmt3dTVBdGlYdEg2YXlOUk0zRVFxamlyWEgxRVJWNjlIVzN3aTYyR1YxcG1DUWZPV213amVLdmllNGM2Tl9DYWZSeVF5ZE9jV3ZYd2Vwak9mMDVkZkk0c2E4UDFDZDhpMmE0?oc=5",
-   "topic": "Hotels"
-  },
-  {
-   "title": "Man Who Allegedly Scammed Hotels After Taking Over Rooms Arrested",
-   "source": "People.com",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjVFSGRyUVFIdVhTLWE1cGYyTWFTaXRYNHhFT3ZHTmllWlpzc3loRGN0LTlOa1RobWlrQWtaYUNlWHNNdHRBa1FBdFFpU3dGSFR0RGJsVnlOU0t4MUxySFdRSmhXS0xvczFGb2xIMmQ1bUltYmwzekFHMEg0UFB0dzgtU19sSEZtT3cwRUw2TnIxdzVWd0M3eXhVdEwxMmE5eHVKQkRsSHlJcGM?oc=5",
    "topic": "Hotels"
   },
   {
@@ -92,6 +99,13 @@
    "date": "2026-12-15",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblFwbDhSZW1hNldMLXpOLUhXei14Uk53aUc5VGVYUV9VSURGaE42aWlSWmRkNDc0WEJCR1ctTldCcFMyRTAzc3liLU9MaWlrRTFhNnMzU3p3WmJ0OWlRNVlvcG9lYUhnSEpqakU0QVJ1U0FhQjRKT19sdDBKUkZHSklOUFloMkVtTElR?oc=5",
    "topic": "Travel"
+  },
+  {
+   "title": "The Scammer Has Your Booking Number",
+   "source": "Hospitality Net",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWNRbFU3LXR5dVZIajBPTU5XQy1BLU04dENsXzNib21FMDcxUnlQMXhvMExETThYMC1qRlVtWWk3N3dkVmR3WWZxSk1BY0stR241ck1NNkZUSHhHRnpjNjFodzJuRmxmUXQ4R0J2cW5oVC01WHczX0E2b3lRRXRjMkVfd05xbDJIdXc?oc=5",
+   "topic": "Reservations"
   },
   {
    "title": "How travel businesses can combat rising payment fraud",
