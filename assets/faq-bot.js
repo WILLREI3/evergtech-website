@@ -90,7 +90,7 @@
     + '.ets-faq input{flex:1;min-width:0;border:1px solid #D8E0EB;border-radius:10px;padding:10px 12px;font:400 15px Figtree,system-ui,sans-serif;color:#0B1626;background:#FFFFFF}'
     + '.ets-faq form button{border:0;border-radius:10px;padding:10px 14px;background:#0E8FC4;color:#03111D;font:600 14px Figtree,system-ui,sans-serif;cursor:pointer}'
     + '.ets-faq .note{font-size:11.5px;color:#556275;padding:0 16px 10px}'
-    + '@media (prefers-color-scheme:dark){.ets-faq{background:#0E1A2E;color:#E4ECF7;border-color:#1E2E47}.ets-faq .bot{background:#070F1C;border-color:#1E2E47}.ets-faq .m a{color:#38C6F4}.ets-faq input{background:#070F1C;color:#E4ECF7;border-color:#1E2E47}.ets-faq form{border-color:#1E2E47}.ets-faq .chips button{background:#0C2A3A;color:#E4ECF7;border-color:#38C6F4}.ets-faq .note{color:#93A5BF}}'
+    + '@media all{.ets-faq{background:#0E1A2E;color:#E4ECF7;border-color:#1E2E47}.ets-faq .bot{background:#070F1C;border-color:#1E2E47}.ets-faq .m a{color:#38C6F4}.ets-faq input{background:#070F1C;color:#E4ECF7;border-color:#1E2E47}.ets-faq form{border-color:#1E2E47}.ets-faq .chips button{background:#0C2A3A;color:#E4ECF7;border-color:#38C6F4}.ets-faq .note{color:#93A5BF}}'
     + '@media (prefers-reduced-motion:no-preference){.ets-faq{animation:etsfaq .18s ease-out}@keyframes etsfaq{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
