@@ -194,7 +194,10 @@
 // "In the field" photo reel. To add a photo: put the file in assets/field/ and add a line below.
 (function(){
   var PHOTOS=[
-    // {src:'assets/field/hitec-2026.webp', alt:'Will Reid speaking with hoteliers at HITEC 2026', tag:'Conference', cap:'HITEC 2026, Las Vegas'},
+    {src:'assets/field/destination-ai.webp', alt:'William Reid of Evergreen Tech Services in conversation with hospitality technology leaders at Destination AI', tag:'Conferences', cap:'Destination AI, Washington, D.C.'},
+    {src:'assets/field/hitec-2024.webp', alt:'William Reid at the HITEC 2024 hospitality technology conference in Charlotte', tag:'Conferences', cap:'HITEC 2024, Charlotte'},
+    {src:'assets/field/hitec-show-floor.webp', alt:'William Reid with industry colleagues on the HITEC exhibit floor', tag:'Colleagues', cap:'With industry colleagues on the HITEC show floor'},
+    {src:'assets/field/creator-summit.webp', alt:'William Reid at the Hospitality Creator Summit', tag:'Conferences', cap:'Hospitality Creator Summit'},
   ];
   var preview=/github\.io$/.test(location.hostname)||/[?&]preview/.test(location.search);
   var list=PHOTOS.slice();
@@ -209,9 +212,11 @@
     return '<figure class="shot'+(p.ph?' ph':'')+'"'+(dup?' aria-hidden="true"':'')+'>'+body+cap+'</figure>';
   }
   var html=list.map(function(p){return tile(p,false);}).join('');
+  var fill=list.slice(); while(fill.length*358<2400) fill=fill.concat(list);
+  var extra=fill.slice(list.length).map(function(p){return tile(p,true);}).join('');
   var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  reel.innerHTML=still?html:html+list.map(function(p){return tile(p,true);}).join('');
-  reel.style.setProperty('--dur',(list.length*7)+'s');
+  reel.innerHTML=still?html:html+extra+fill.map(function(p){return tile(p,true);}).join('');
+  reel.style.setProperty('--dur',(fill.length*7)+'s');
   sec.hidden=false;
   if(!still){
     var io=new IntersectionObserver(function(es){reel.classList.toggle('run',es[0].isIntersecting);});
