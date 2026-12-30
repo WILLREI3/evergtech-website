@@ -75,7 +75,7 @@
   function track(id) { try { if (window.gtag) window.gtag('event', 'faq_question', { faq_id: id }); } catch (e) {} }
 
   var css = ''
-    + '.ets-faq-btn{position:fixed;right:20px;bottom:20px;z-index:9998;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:14px 18px;background:#0E8FC4;color:#03111D;font:600 15px/1 Figtree,system-ui,sans-serif;box-shadow:0 8px 24px rgba(3,17,29,.3);cursor:pointer}'
+    + '.ets-faq-btn.mini{padding:15px}.ets-faq-btn.mini .ets-faq-lbl{display:none}.ets-faq-btn{position:fixed;right:20px;bottom:20px;z-index:9998;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:14px 18px;background:#0E8FC4;color:#03111D;font:600 15px/1 Figtree,system-ui,sans-serif;box-shadow:0 8px 24px rgba(3,17,29,.3);cursor:pointer}'
     + '.ets-faq-btn:focus-visible{outline:3px solid #EAF1FB;outline-offset:3px}'
     + '.ets-faq{position:fixed;right:20px;bottom:84px;z-index:9999;width:min(380px,calc(100vw - 32px));max-height:min(560px,calc(100vh - 120px));display:flex;flex-direction:column;background:#FFFFFF;color:#0B1626;border:1px solid #D8E0EB;border-radius:18px;box-shadow:0 18px 48px rgba(3,17,29,.28);font:400 15px/1.5 Figtree,system-ui,sans-serif;overflow:hidden;padding:0;margin:0}.ets-faq *{box-sizing:border-box}.ets-faq p{margin:0}'
     + '.ets-faq[hidden]{display:none}'
@@ -96,7 +96,12 @@
 
   var btn = document.createElement('button');
   btn.className = 'ets-faq-btn'; btn.type = 'button'; btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'ets-faq');
-  btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Questions?';
+  btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="ets-faq-lbl">Questions?</span>';
+  btn.setAttribute('aria-label', 'Questions? Ask ETS');
+  // on phones, shrink to an icon once the visitor scrolls, so it never covers the text they're reading
+  var mq = matchMedia('(max-width: 760px)');
+  function sizeBtn(){ btn.classList.toggle('mini', mq.matches && scrollY > 400); }
+  addEventListener('scroll', sizeBtn, {passive: true}); sizeBtn();
   var box = document.createElement('section');
   box.className = 'ets-faq'; box.id = 'ets-faq'; box.hidden = true; box.setAttribute('aria-label', 'Ask ETS: common questions');
   box.innerHTML = '<header><div><b>Ask ETS</b><span>Quick answers to common questions</span></div><button type="button" aria-label="Close">×</button></header>'
