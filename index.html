@@ -88,8 +88,8 @@
   </div></section>
 
   <section id="field" style="padding-top:0" aria-labelledby="field-h" hidden>
-    <div class="wrap"><div class="sec-head"><p class="eyebrow">In the field</p><h2 id="field-h">On property, with our clients and across the industry</h2></div></div>
-    <div class="reel" tabindex="0" aria-label="Photos of ETS with clients, colleagues and at conferences. Hover or focus to pause.">
+    <div class="wrap"><div class="sec-head"><p class="eyebrow">Industry events</p><h2 id="field-h">At the industry conferences that keep us on the cutting edge</h2></div></div>
+    <div class="reel" tabindex="0" aria-label="Photos of ETS at hospitality technology conferences. Hover or focus to pause.">
       <div class="reel-track" id="reel"></div>
     </div>
   </section>
@@ -202,7 +202,7 @@
   var preview=/github\.io$/.test(location.hostname)||/[?&]preview/.test(location.search);
   var list=PHOTOS.slice();
   if(!list.length){ if(!preview) return;
-    list=['Client walkthrough','Conference panel','Team on property','Event Wi-Fi setup','Colleagues at an industry dinner','Assessment call'].map(function(t,i){return {ph:true,cap:t,tag:['Clients','Conferences','Colleagues'][i%3]};});
+    list=['Conference panel','Show floor','Industry dinner','Keynote','Exhibit hall','Workshop'].map(function(t,i){return {ph:true,cap:t,tag:'Conferences'};});
   }
   var sec=document.getElementById('field'), reel=document.getElementById('reel');
   function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
