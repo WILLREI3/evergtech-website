@@ -101,13 +101,6 @@
     </div>
   </div></section>
 
-  <section id="field" style="padding-top:0" aria-labelledby="field-h" hidden>
-    <div class="wrap"><div class="sec-head"><p class="eyebrow">Industry events</p><h2 id="field-h">At the industry conferences that keep us on the cutting edge</h2></div></div>
-    <div class="reel" tabindex="0" aria-label="Photos of ETS at hospitality technology conferences. Hover or focus to pause.">
-      <div class="reel-track" id="reel"></div>
-    </div>
-  </section>
-
   <section id="insights" style="padding-top:0"><div class="wrap">
     <div class="sec-head"><p class="eyebrow">Insights</p><h2>Straight talk on AI and hotel technology.</h2></div>
     <div class="posts">
@@ -162,6 +155,13 @@
     </div>
   </div></section>
 
+  <section id="field" style="padding-top:0" aria-labelledby="field-h" hidden>
+    <div class="wrap"><div class="sec-head"><p class="eyebrow">Industry events</p><h2 id="field-h">At the industry conferences that keep us on the cutting edge</h2></div></div>
+    <div class="reel" tabindex="0" aria-label="Photos of ETS at hospitality technology conferences. Hover or focus to pause.">
+      <div class="reel-track" id="reel"></div>
+    </div>
+  </section>
+
 </main>
 
 <footer><div class="wrap">
@@ -174,10 +174,11 @@
 (function(){
   var b=document.createElement('a'); b.className='btn btn-brass float-cta'; b.href='#assessment'; b.textContent='Get my free assessment'; b.tabIndex=-1; b.setAttribute('aria-hidden','true');
   document.body.appendChild(b);
-  var hero=document.getElementById('top'), form=document.getElementById('assessment'), heroOut=false, formIn=false;
-  function set(){ var on=heroOut&&!formIn; b.classList.toggle('on',on); b.tabIndex=on?0:-1; b.setAttribute('aria-hidden',on?'false':'true'); }
+  var hero=document.getElementById('top'), form=document.getElementById('assessment'), foot=document.querySelector('footer'), heroOut=false, formIn=false, footIn=false;
+  function set(){ var on=heroOut&&!formIn&&!footIn; b.classList.toggle('on',on); b.tabIndex=on?0:-1; b.setAttribute('aria-hidden',on?'false':'true'); }
   new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting;set();}).observe(hero);
   new IntersectionObserver(function(e){formIn=e[0].isIntersecting;set();},{rootMargin:'0px 0px 200px 0px'}).observe(form);
+  if(foot) new IntersectionObserver(function(e){footIn=e[0].isIntersecting;set();}).observe(foot);
 })();
 
 // "In the field" photo reel. To add a photo: put the file in assets/field/ and add a line below.
